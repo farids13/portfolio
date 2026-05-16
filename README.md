@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🧭 SATRIA'S SOVEREIGN ROADMAP
 
-## Getting Started
+Repositori ini adalah **Pusat Komando Strategis** untuk transformasi Satria menjadi seorang *Sovereign Architect* sebelum Oktober 2026.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 📺 EXECUTION HUB (DASHBOARD)
+Pantau kedaulatan Anda secara real-time di sini:
+👉 **[BUKA DASHBOARD V6](./dashboard-v1/index.html)**
+*(Data dikelola otomatis oleh AI asisten Anda)*
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📂 THE ARCHITECTURE
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 1. [MY-CORE-IDENTITY](./MY-CORE-IDENTITY)
+Fondasi batin, profil diri, dan pemetaan "Labyrinth" (hambatan diri).
 
-## Learn More
+### 2. [SOVEREIGN-STRATEGY](./SOVEREIGN-STRATEGY)
+Rencana tempur bisnis, roadmap eksekusi, dan log validasi customer (Market Ready).
 
-To learn more about Next.js, take a look at the following resources:
+### 3. [AI-COMMAND-SYSTEM](./AI-COMMAND-SYSTEM)
+Pusat operasional harian. Di sini Anda melapor harian (`DAILY-REPORT.md`) dan di sini AI memberikan komando (`ADVICE.md`).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🤖 AI PROTOCOL
+Aturan bagi asisten AI untuk memproses data repo ini ada di file **[AGENT.md](./AGENT.md)**.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+*"Barangsiapa yang bersungguh-sungguh (ber-Mujahadah) di jalan Kami, niscaya akan Kami tunjukkan kepadanya jalan-jalan Kami." (QS. Al-Ankabut: 69)*

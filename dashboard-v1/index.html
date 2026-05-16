@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sovereign Monitor V6</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="sovereign-v6">
+    <div class="app-container">
+        <!-- Dashboard Header -->
+        <header class="top-nav">
+            <div class="user-id">SATRIA <span class="badge">Sovereign Architect</span></div>
+            <!-- AI System Status Indicator -->
+            <div class="ai-status">
+                <span class="pulse-dot"></span>
+                <span class="ai-status-text">AI AUDITOR ACTIVE: REPORT VIA DAILY-REPORT.MD</span>
+            </div>
+            <div class="top-actions">
+                <button id="lang-toggle" class="lang-btn">EN</button>
+            </div>
+        </header>
+
+        <!-- Revenue Progress -->
+        <section class="revenue-tracker">
+            <div class="rev-labels">
+                <span class="rev-target-lbl">REVENUE TARGET: <span class="gold">Rp 10.000.000</span></span>
+                <span id="rev-percent" class="rev-val">0%</span>
+            </div>
+            <div class="rev-track"><div id="rev-fill" class="rev-fill"></div></div>
+        </section>
+
+        <!-- Main Monitor -->
+        <main class="workspace">
+            <!-- Left: Current Focus -->
+            <section class="focus-pane">
+                <div class="focus-card">
+                    <span class="focus-label">CURRENT MISSION</span>
+                    <h1 id="focus-title">...</h1>
+                    <p id="focus-instruction">...</p>
+                    
+                    <div id="phase-stepper" class="stepper"></div>
+
+                    <div class="readiness-meter-container">
+                        <div class="meter-label"><span id="lbl-readiness">MARKET READINESS</span> <span id="val-readiness">0%</span></div>
+                        <div class="meter-track"><div id="meter-fill" class="meter-fill"></div></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Right: Pillars & Advice -->
+            <section class="pillars-pane">
+                <div class="pillars-content-box">
+                    <div class="pillars-tabs">
+                        <button class="tab-btn active" data-tab="skills">SKILLS</button>
+                        <button class="tab-btn" data-tab="connections">NETWORK</button>
+                        <button class="tab-btn" data-tab="assets">ASSETS</button>
+                        <button class="tab-btn" data-tab="history">HISTORY</button>
+                    </div>
+                    <!-- Content Area -->
+                    <div id="tab-content" class="tab-content">
+                        <!-- Dynamic content injected here -->
+                    </div>
+                </div>
+
+                <!-- AI Strategic Advice Box -->
+                <div class="advice-card">
+                    <div class="ai-header"><i data-lucide="brain-circuit"></i> STRATEGIC ADVICE / ADVICE.MD</div>
+                    <div class="advice-content">
+                        <div class="advice-item">
+                            <span class="advice-lbl">MAIN FOCUS:</span>
+                            <span id="advice-focus" class="advice-val">...</span>
+                        </div>
+                        <div class="advice-item">
+                            <span class="advice-lbl">QUICK WIN:</span>
+                            <span id="advice-quickwin" class="advice-val">...</span>
+                        </div>
+                        <div class="advice-item">
+                            <span class="advice-lbl">RISK ALERT:</span>
+                            <span id="advice-risk" class="advice-val">...</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Status Bar -->
+        <footer class="status-bar">
+            <div class="status-item"><i data-lucide="shield"></i> <span id="runway-val">300 Days of Freedom</span></div>
+            <div class="status-item"><i data-lucide="zap"></i> <span id="xp-val">0 XP</span></div>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="data.js"></script>
+    <script src="missions.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
