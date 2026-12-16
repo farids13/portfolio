@@ -3,6 +3,8 @@ import { Amiri } from "next/font/google";
 
 import type { Metadata } from "next";
 
+import { profile } from '@/data/portfolio';
+
 import "../style/globals.css";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
@@ -32,8 +34,9 @@ const amiri = Amiri({
 });
 
 export const metadata: Metadata = {
-  title: "Farid Satria",
-  description: "Full Stack Developer",
+  metadataBase: new URL(profile.url),
+  title: `${profile.name} | ${profile.title}`,
+  description: profile.summary,
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

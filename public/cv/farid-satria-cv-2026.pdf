@@ -1,0 +1,160 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4568 >>
+stream
+BT /F2 20 Tf 48 790 Td (Farid Satria) Tj ET
+BT /F2 12 Tf 48 765 Td (Senior Full-Stack, Back-End & AI-Native Software Engineer) Tj ET
+BT /F1 10 Tf 48 748 Td (South Jakarta, Indonesia | faridsatria24@gmail.com | +62 895-3584-96255) Tj ET
+BT /F1 10 Tf 48 733 Td (https://www.difast.my.id/ | CV 2026) Tj ET
+BT /F2 12 Tf 48 706 Td (Professional Summary) Tj ET
+BT /F1 10 Tf 48 689 Td (Results-driven Software Engineer with 6+ years of experience building and modernizing) Tj ET
+BT /F1 10 Tf 48 674 Td (enterprise-grade Financial ERP, Budgeting \(RAB\), General Ledger Accounting, and Student Billing) Tj ET
+BT /F1 10 Tf 48 659 Td (platforms \(IFSS-2\), alongside event-driven Java microservices \(ISMAYA+\), offline-first mobile) Tj ET
+BT /F1 10 Tf 48 644 Td (POS solutions \(Ano POS\), and AI-assisted engineering workflows. Proven track record in leading) Tj ET
+BT /F1 10 Tf 48 629 Td (technical execution and code architecture across backend microservices and back-office portals,) Tj ET
+BT /F1 10 Tf 48 614 Td (managing 35+ microservice configurations across multi-cluster GitOps pipelines, and enforcing) Tj ET
+BT /F1 10 Tf 48 599 Td (strict CI/CD quality gates \(1,500+ unit tests, zero SonarQube issues\).) Tj ET
+BT /F2 12 Tf 48 572 Td (Work Experience) Tj ET
+BT /F2 11 Tf 48 555 Td (Full-Stack & Back-End Software Engineer \(Technical Lead - IFSS-2\)) Tj ET
+BT /F1 10 Tf 48 539 Td (PT Buana Varia Komputama \(PT Harmonix Teknologi Peentar\) | January 2025 - December 2026) Tj ET
+BT /F1 10 Tf 48 524 Td (- Delegated by engineering management to lead end-to-end technical execution, code) Tj ET
+BT /F1 10 Tf 48 509 Td (style/architecture standards, and core IFSS-2 delivery for Universitas Mercu Buana across 35+) Tj ET
+BT /F1 10 Tf 48 494 Td (enterprise microservices.) Tj ET
+BT /F1 10 Tf 48 479 Td (- Modernized legacy modules into domain-separated Spring Boot 3 / Java 21 microservices:) Tj ET
+BT /F1 10 Tf 48 464 Td (accounting, authentication, student, organization, partner, HR, governance, address, and) Tj ET
+BT /F1 10 Tf 48 449 Td (notification; REST APIs, OpenAPI/Swagger, OAuth 2.0 / JWT.) Tj ET
+BT /F1 10 Tf 48 434 Td (- Built RAB planning and budget ceiling pessimistic locking, RAB/Non-RAB transfers, Payment) Tj ET
+BT /F1 10 Tf 48 419 Td (Requests, Cash Advances \(CAR\), LPJ, Petty Cash, Payment Vouchers with atomic) Tj ET
+BT /F1 10 Tf 48 404 Td (numbering/concurrency locks, and Cheque Clearance.) Tj ET
+BT /F1 10 Tf 48 389 Td (- Delivered double-entry journals, General Ledger, Subledger, Trial Balance, Balance Sheet,) Tj ET
+BT /F1 10 Tf 48 374 Td (Profit & Loss, Tax Reports, Cash/Bank Reconciliation, Student Billing, and non-destructive) Tj ET
+BT /F1 10 Tf 48 359 Td (Monthly Closing.) Tj ET
+BT /F1 10 Tf 48 344 Td (- Built Next.js App Router / TypeScript portals with React Hook Form, Zod, Zustand, PrimeReact,) Tj ET
+BT /F1 10 Tf 48 329 Td (and Tailwind CSS; integrated MinIO, Redis, JasperReports, and Apache POI.) Tj ET
+BT /F1 10 Tf 48 314 Td (- Managed GitLab CI/CD and Argo CD GitOps for 36+ services across Mercubuana, Aori, and Kimia) Tj ET
+BT /F1 10 Tf 48 299 Td (Farma clusters; enforced SonarQube quality gates with 1,500+ backend tests, 865+ frontend tests,) Tj ET
+BT /F1 10 Tf 48 284 Td (zero SonarQube issues, and Playwright E2E tests.) Tj ET
+BT /F2 11 Tf 48 261 Td (Full-Stack Web & Mobile Developer) Tj ET
+BT /F1 10 Tf 48 245 Td (PT Sarana Integrasi Informatika Nusantara | September 2023 - December 2024) Tj ET
+BT /F1 10 Tf 48 230 Td (- Built Notulensia & Back-Office CRM with React.js, TypeScript, Google Meet API, WhatsApp/Email) Tj ET
+BT /F1 10 Tf 48 215 Td (reminders, and automated PDF recaps; developed cross-platform Android/iOS Mobile POS with) Tj ET
+BT /F1 10 Tf 48 200 Td (Flutter, Dart, SQLite, Supabase, Firebase Auth, barcode scanning, and Shorebird OTA.) Tj ET
+BT /F2 11 Tf 48 177 Td (Back-End Developer) Tj ET
+BT /F1 10 Tf 48 161 Td (Ismaya Group | October 2022 - August 2023) Tj ET
+BT /F1 10 Tf 48 146 Td (- Engineered core Java Quarkus, Apache Kafka, and PostgreSQL microservices for ISMAYA+ \(formerly) Tj ET
+BT /F1 10 Tf 48 131 Td (FOOMA\), with 500K+ Downloads on Google Play \(4.4 stars\): live event token payment and) Tj ET
+BT /F1 10 Tf 48 116 Td (self-service refunds, customer segmentation, loyalty coins/vouchers, mission gamification, and) Tj ET
+BT /F1 10 Tf 48 101 Td (back-office APIs.) Tj ET
+BT /F2 11 Tf 48 78 Td (Back-End Developer \(Intern\)) Tj ET
+BT /F1 10 Tf 48 62 Td (MyRepublic Indonesia | August 2022 - October 2022) Tj ET
+BT /F1 9 Tf 48 28 Td (Farid Satria | CV 2026 | Page 1 of 3) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 4131 >>
+stream
+BT /F1 10 Tf 48 790 Td (- Built secure OTP generation and verification APIs for mobile login \(Stella Project MVP 2\)) Tj ET
+BT /F1 10 Tf 48 775 Td (using Java and Apache Kafka.) Tj ET
+BT /F2 11 Tf 48 752 Td (Full-Stack Web Developer) Tj ET
+BT /F1 10 Tf 48 736 Td (Freelance | January 2020 - July 2022) Tj ET
+BT /F1 10 Tf 48 721 Td (- Built a Supply Chain & Sales Monitoring web application using PHP MVC, MySQL, JavaScript, and) Tj ET
+BT /F1 10 Tf 48 706 Td (Bootstrap with barcode-based inventory tracking.) Tj ET
+BT /F2 12 Tf 48 671 Td (Featured Projects & R&D) Tj ET
+BT /F2 11 Tf 48 654 Td (IFSS-2 \(Integrated Financial & Student System\) - Universitas Mercu Buana) Tj ET
+BT /F1 10 Tf 48 638 Td (Technical Project Lead | 2025 - 2026) Tj ET
+BT /F1 10 Tf 48 623 Td (RAB Budgeting & Ceiling Control; Financial Disbursement, Treasury & Student Billing; General) Tj ET
+BT /F1 10 Tf 48 608 Td (Ledger & Double-Entry Accounting Engine.) Tj ET
+BT /F1 10 Tf 48 593 Td (Stack: Java 21, Spring Boot 3, Next.js App Router, PrimeReact, Zustand, MinIO, JasperReports,) Tj ET
+BT /F1 10 Tf 48 578 Td (Apache POI, Argo CD) Tj ET
+BT /F2 11 Tf 48 555 Td (Ano POS - Offline-First Multi-Tenant Mobile Point-of-Sale) Tj ET
+BT /F1 10 Tf 48 539 Td (Independent product | Published on Google Play Store | March 2024 - Present) Tj ET
+BT /F1 10 Tf 48 524 Td (Multi-tenant local database isolation, atomic/idempotent checkout, COGS \(HPP\) estimation,) Tj ET
+BT /F1 10 Tf 48 509 Td (warehouse transfers, Bluetooth thermal printing, and Shorebird OTA.) Tj ET
+BT /F1 10 Tf 48 494 Td (Stack: Flutter, Dart 3.7, BLoC, bloc_concurrency, PowerSync, SQLite, Supabase, Shorebird OTA) Tj ET
+BT /F2 11 Tf 48 471 Td (ISMAYA+ \(formerly FOOMA\) - F&B, Loyalty & Live Event Super-App) Tj ET
+BT /F1 10 Tf 48 455 Td (Ismaya Group | 500K+ Downloads on Google Play \(4.4 stars\) | 2022 - 2023) Tj ET
+BT /F1 10 Tf 48 440 Td (Event-driven microservices for loyalty rewards, vouchers, missions, and live event token) Tj ET
+BT /F1 10 Tf 48 425 Td (payments and refunds.) Tj ET
+BT /F1 10 Tf 48 410 Td (Stack: Java, Quarkus, Apache Kafka, PostgreSQL) Tj ET
+BT /F2 11 Tf 48 387 Td (AI Engineering, Local LLM Inference & Multi-Agent Platform) Tj ET
+BT /F1 10 Tf 48 371 Td (R&D | 9Router, omniroute, oMLX, db-tool, git-context | 2026) Tj ET
+BT /F1 10 Tf 48 356 Td (Unified multi-provider LLM routing with OpenAI/Anthropic protocols, SQLite fallback and semantic) Tj ET
+BT /F1 10 Tf 48 341 Td (caching; local Apple Silicon MLX inference via oMLX \(Qwen3-Coder-30B, DeepSeek-R1, Gemma-4,) Tj ET
+BT /F1 10 Tf 48 326 Td (Whisper\); multi-agent orchestration with OpenCode, Claude Code, Codex, Hermes, Pi, MCP and) Tj ET
+BT /F1 10 Tf 48 311 Td (/bg-watch; audited read-only PostgreSQL AI safety guardrails in db-tool.) Tj ET
+BT /F1 10 Tf 48 296 Td (Stack: Apple MLX, MCP, Multi-Agent Orchestration, OpenCode, Claude Code, Codex, SQLite,) Tj ET
+BT /F1 10 Tf 48 281 Td (PostgreSQL) Tj ET
+BT /F2 11 Tf 48 258 Td (Infrastructure & Developer Productivity Tooling) Tj ET
+BT /F1 10 Tf 48 242 Td (R&D | k8s-infra, pg-vault, linux-dev-tool, dev-stack | 2026) Tj ET
+BT /F1 10 Tf 48 227 Td (Reproducible Kubernetes infrastructure with kubeadm, Flannel, NGINX Ingress, Argo CD, Prometheus) Tj ET
+BT /F1 10 Tf 48 212 Td (and Cloudflare Tunnel; PostgreSQL backup/restore TUI with pg-vault.) Tj ET
+BT /F1 10 Tf 48 197 Td (Stack: Kubernetes, Argo CD, Kustomize, SOPS, Prometheus, Cloudflare Tunnel, PostgreSQL) Tj ET
+BT /F2 12 Tf 48 162 Td (Technical Skills) Tj ET
+BT /F2 11 Tf 48 145 Td (Back-End & Enterprise) Tj ET
+BT /F1 10 Tf 48 129 Td (Java 21, Spring Boot 3, Quarkus, REST APIs, OpenAPI/Swagger, OAuth 2.0 / JWT, JasperReports,) Tj ET
+BT /F1 10 Tf 48 114 Td (Apache POI, PHP MVC) Tj ET
+BT /F2 11 Tf 48 99 Td (Front-End & Mobile) Tj ET
+BT /F1 10 Tf 48 83 Td (Next.js App Router, React, TypeScript, JavaScript, React Hook Form, Zod, Zustand, PrimeReact,) Tj ET
+BT /F1 10 Tf 48 68 Td (Tailwind CSS, Flutter, Dart 3.7, BLoC, PowerSync, Shorebird OTA, Playwright) Tj ET
+BT /F2 11 Tf 48 53 Td (AI Engineering & Agentic Tooling) Tj ET
+BT /F1 9 Tf 48 28 Td (Farid Satria | CV 2026 | Page 2 of 3) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 1244 >>
+stream
+BT /F1 10 Tf 48 790 Td (Apple MLX, MCP, Multi-Agent Orchestration, 9Router, omniroute, oMLX, db-tool, git-context,) Tj ET
+BT /F1 10 Tf 48 775 Td (OpenCode, Claude Code, Codex, Hermes, Pi, /bg-watch, Semantic Caching, Local LLM Inference) Tj ET
+BT /F2 11 Tf 48 760 Td (Cloud, Kubernetes & DevOps) Tj ET
+BT /F1 10 Tf 48 744 Td (Kubernetes, Docker, Argo CD, Kustomize, SOPS, GitLab CI/CD, SonarQube, kubeadm, Flannel, NGINX) Tj ET
+BT /F1 10 Tf 48 729 Td (Ingress, Prometheus, Cloudflare Tunnel, Linux, k8s-infra, pg-vault, linux-dev-tool, dev-stack) Tj ET
+BT /F2 11 Tf 48 714 Td (Databases, Storage & Messaging) Tj ET
+BT /F1 10 Tf 48 698 Td (PostgreSQL, MySQL, SQLite, Supabase, Firebase Auth, Redis, MinIO, Apache Kafka) Tj ET
+BT /F2 12 Tf 48 671 Td (Education & Certifications) Tj ET
+BT /F2 11 Tf 48 654 Td (Bachelor of Education in Electrical Engineering) Tj ET
+BT /F1 10 Tf 48 638 Td (State University of Surabaya \(UNESA\) | 2017 - 2021 | GPA: 3.62 / 4.00) Tj ET
+BT /F1 10 Tf 48 623 Td (- Dewo Robotics \(2018 - 2021\)) Tj ET
+BT /F1 10 Tf 48 608 Td (- Kawah Edukasi Batch II Back-End Certification) Tj ET
+BT /F1 10 Tf 48 593 Td (- Honorable Mention Champion KRPAI 2019) Tj ET
+BT /F1 9 Tf 48 28 Td (Farid Satria | CV 2026 | Page 3 of 3) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000000408 00000 n 
+0000005027 00000 n 
+0000005163 00000 n 
+0000009345 00000 n 
+0000009482 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+10778
+%%EOF

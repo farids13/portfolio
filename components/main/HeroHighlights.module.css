@@ -1,0 +1,60 @@
+.highlights {
+  position: relative;
+  z-index: 4;
+  display: grid;
+  gap: 20px;
+  padding: 24px;
+  background: #0a1022;
+}
+
+.card {
+  --tilt-x: 0deg;
+  --tilt-y: 0deg;
+  min-width: 0;
+  padding: 22px;
+  border: none;
+  border-radius: 20px;
+  background: rgb(19 27 43 / 94%);
+  box-shadow:
+    0 16px 36px rgb(0 0 0 / 30%),
+    0 0 18px rgb(190 242 100 / 10%),
+    0 0 48px rgb(190 242 100 / 7%);
+  backdrop-filter: blur(12px);
+  color: white;
+}
+
+.eyebrow {
+  margin-bottom: 20px;
+  color: #d9f99d;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.skill + .skill { margin-top: 16px; }
+.skillLabel { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; }
+.skillLabel span:last-child { color: #d9f99d; font-variant-numeric: tabular-nums; }
+.track { height: 4px; margin-top: 8px; border-radius: 4px; background: rgb(255 255 255 / 12%); overflow: hidden; }
+.track span { display: block; height: 100%; background: #d9f99d; border-radius: inherit; }
+.note { margin-top: 18px; font-size: 11px; line-height: 1.5; color: #94a3b8; }
+.metrics { display: grid; gap: 14px; }
+.metrics > div { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.metrics dt { color: #d9f99d; font-size: 28px; font-weight: 700; line-height: 1; }
+.metrics dd { color: #cbd5e1; font-size: 12px; text-align: right; }
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  .highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 24px 40px; }
+}
+
+@media (min-width: 1024px) {
+  .highlights { position: absolute; inset: 0; display: block; padding: 0; background: transparent; pointer-events: none; }
+  .card { position: absolute; top: 43%; width: clamp(220px, 22vw, 290px); pointer-events: auto; transform: perspective(900px) rotate(var(--angle)) rotateX(var(--tilt-x)) rotateY(var(--tilt-y)); transition: transform 180ms ease-out, box-shadow 250ms ease-out; }
+  .card:hover { box-shadow: 0 20px 40px rgb(0 0 0 / 35%), 0 0 24px rgb(190 242 100 / 22%), 0 0 64px rgb(190 242 100 / 13%); }
+  .skills { --angle: -6deg; left: 4%; }
+  .stats { --angle: 6deg; right: 4%; top: 47%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card { transform: none; transition: none; }
+}

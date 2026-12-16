@@ -4,35 +4,11 @@ import clsx from 'clsx';
 import Image from 'next/image';
 import React, { useState, useRef } from 'react';
 
-const items = [
-
-  {
-    title: 'Ano POS Mobile Apps',
-    image: '/images/job-4.webp',
-  },
-  {
-    title: 'Mercubuana Website Accounting',
-    image: '/images/job-5.webp',
-  },
-  {
-    title: 'Platform Notulensia',
-    image: '/images/job-3.webp',
-  },
-  {
-    title: 'BackEnd Ismaya+ Apps',
-    image: '/images/job-2.webp',
-  },
-  {
-    title: 'Excel Macro Kasir IR Cell',
-    image: '/images/job-1.1.webp',
-  },
-  {
-    title: 'Web Kasir IR Cell',
-    image: '/images/job-1.webp',
-  },
-];
+import { projects as items } from '@/data/portfolio';
+import { useI18n } from '@/hooks/useI18n';
 
 export default function HoverCarousel() {
+  const { locale } = useI18n();
   const containerRef = useRef<HTMLDivElement>(null);
   const [isDragging, setIsDragging] = useState(false);
   const [startX, setStartX] = useState(0);
@@ -82,9 +58,9 @@ export default function HoverCarousel() {
         <div
           key={index}
           className={clsx(
-            'relative flex-shrink-0 max-h-full h-[520px] overflow-hidden transition-all duration-300 rounded-2xl cursor-pointer',
+            'relative flex-shrink-0 max-h-full h-[420px] sm:h-[520px] overflow-hidden transition-all duration-300 rounded-2xl cursor-pointer',
             hoveredIndex === index
-              ? 'w-[50%]'
+              ? 'w-[85%] sm:w-[60%]'
               : hoveredIndex === 0
                 ? 'w-[100px]'
                 : 'w-[25%] brightness-75'
@@ -92,22 +68,24 @@ export default function HoverCarousel() {
           onMouseEnter={() => setHoveredIndex(index)}
           onMouseLeave={() => setHoveredIndex(0)}
         >
-          <Image
+          {item.image ? <Image
             src={item.image}
             alt={item.title}
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
             className="object-cover transition-all duration-300"
-          />
+          /> : <div className="absolute inset-0 bg-gradient-to-br from-[#151d33] via-[#243953] to-[#0a1022] flex items-center justify-center p-4"><span className={clsx('text-lime-200/60 font-mono text-xl sm:text-3xl whitespace-nowrap transition-opacity', hoveredIndex === index ? 'opacity-100' : 'opacity-0')}>{item.id === 'ai-engineering' ? 'AI / MCP' : 'K8S / GitOps'}</span></div>}
           <div className="absolute inset-0 flex items-end">
             {/* Gradient overlay */}
             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
             
             {/* Text container */}
-            <div className="relative p-6 w-full">
-              <h2 className="text-white text-2xl font-bold leading-tight drop-shadow-lg">
-                {item.title}
+            <div className={clsx('relative p-4 sm:p-6 w-full min-w-0 transition-opacity duration-200', hoveredIndex === index ? 'opacity-100' : 'opacity-0')} aria-hidden={hoveredIndex !== index}>
+              <h2 title={item.title} className="text-white text-xl sm:text-2xl font-bold leading-snug break-words line-clamp-2 drop-shadow-lg">
+                {item.shortTitle}
               </h2>
+              <p className="text-gray-200 text-xs sm:text-sm mt-3">{item.period[locale]}</p>
+              <p className="text-lime-200 text-xs sm:text-sm leading-relaxed mt-2 line-clamp-3 break-words">{item.attribution[locale]}</p>
               <div className="w-12 h-1 bg-lime-400 mt-2 rounded-full" />
             </div>
           </div>

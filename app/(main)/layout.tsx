@@ -1,8 +1,10 @@
 import type { Metadata } from 'next';
 
+import { profile } from '@/data/portfolio';
+
 export const metadata: Metadata = {
-  title: 'Farid Satria',
-  description: 'Full Stack Developer',
+  title: `${profile.name} | ${profile.title}`,
+  description: profile.summary,
 };
 
 
