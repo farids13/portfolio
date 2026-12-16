@@ -1,0 +1,262 @@
+[
+  {
+    "text": "FARID SATRIA",
+    "bullet": false
+  },
+  {
+    "text": "Senior Full-Stack, Back-End & AI-Native Software Engineer",
+    "bullet": false
+  },
+  {
+    "text": "South Jakarta, Indonesia  |  +62 895-3584-96255  |  faridsatria24@gmail.com  |  https://www.satria-dev.my.id/",
+    "bullet": false
+  },
+  {
+    "text": "PROFESSIONAL SUMMARY",
+    "bullet": false
+  },
+  {
+    "text": "Results-driven Software Engineer with 6+ years of experience building and modernizing enterprise-grade Financial ERP, Budgeting (RAB), General Ledger Accounting, and Student Billing platforms (IFSS-2), alongside event-driven Java microservices, offline-first mobile POS solutions, and AI-assisted engineering workflows. Proficient in Java (Java 8/21, Spring Boot 3, Quarkus), Next.js / React (TypeScript), Flutter (Dart), PostgreSQL, Redis, Kubernetes / Argo CD, and AI Engineering (LLM Routing, Local MLX Inference, MCP, Multi-Agent Orchestration). Proven track record in leading technical execution and code architecture across backend microservices and back-office portals, managing 35+ microservice configurations across multi-cluster GitOps pipelines, and enforcing strict CI/CD quality gates (1,500+ unit tests, zero SonarQube issues).",
+    "bullet": false
+  },
+  {
+    "text": "WORK EXPERIENCE",
+    "bullet": false
+  },
+  {
+    "text": "Full-Stack & Back-End Software Engineer (Technical Lead – IFSS-2) — PT Buana Varia Komputama (PT Harmonix Teknologi Peentar)January 2025 – December 2026",
+    "bullet": false
+  },
+  {
+    "text": "Delegated by engineering management to lead end-to-end technical execution, code style/architecture standards, and core feature delivery for IFSS-2 (Integrated Financial & Student System — Universitas Mercu Buana) across 35+ enterprise microservices.",
+    "bullet": false
+  },
+  {
+    "text": "Enterprise Microservices Modernization & Core Financial Architecture (Java 21, Spring Boot 3, PostgreSQL, Redis, MinIO):",
+    "bullet": true
+  },
+  {
+    "text": "Enterprise Microservices Modernization: Led and executed the migration of legacy modules into domain-separated Spring Boot 3 (Java 21) microservices (accounting, authentication, student, organization, partner, HR, governance, address, and notification services) with standardized REST APIs, Swagger/OpenAPI docs, and OAuth 2.0 / JWT security.",
+    "bullet": true
+  },
+  {
+    "text": "Budget Planning & Control (RAB System): Engineered end-to-end Budget Planning (RAB), budget ceiling management (Pagu Anggaran) with pessimistic locking, budget transfer/relocation workflows (including non-RAB/repeated transfers), and real-time Budget vs. Realization monitoring with bulk Excel upload recovery.",
+    "bullet": true
+  },
+  {
+    "text": "Financial Disbursement & Multi-Level Approval Engine: Built core financial transaction workflows—Payment Requests, Cash Advances (CAR & limit validation), Accountability Reports (LPJ), Petty Cash, Account Transfers, Payment Vouchers, and Cheque Clearance—supporting multi-level approvals, auto-save concurrency protection, and atomic voucher numbering.",
+    "bullet": true
+  },
+  {
+    "text": "Core Accounting, General Ledger (GL) & Period Closing: Implemented Manual & Automated Double-Entry Journal Entries, batch JSON/Excel journal imports, General Ledger (Buku Besar), Subsidiary Ledger (Buku Besar Pembantu), Trial Balance, Balance Sheet, Profit & Loss, Tax Reports, Cash/Bank Reconciliation, and non-destructive Monthly Book Closing.",
+    "bullet": true
+  },
+  {
+    "text": "Student & Non-Student Billing Cycle: Developed verification, monitoring, and reporting flows for Student Invoices, Student Payment Receipts, External Invoices, and Non-Student Receipts with location-scoped RBAC access control, Redis distributed caching, and JasperReports / Apache POI PDF & Excel exports.",
+    "bullet": true
+  },
+  {
+    "text": "Back-Office Enterprise Web Front-End (Next.js App Router, React, TypeScript, PrimeReact, Tailwind CSS, Zustand):",
+    "bullet": true
+  },
+  {
+    "text": "Built and standardized complex ERP back-office UI modules using Next.js (App Router), TypeScript, React Hook Form, Zod, Zustand, PrimeReact, and Tailwind CSS, featuring URL-persisted filters, lazy-loaded remote dropdowns, standardized Rupiah/accounting displays, and skeleton loading states.",
+    "bullet": true
+  },
+  {
+    "text": "Integrated MinIO object storage (presigned URLs, multipart uploads with progress tracking, corrupted-file detection, and audited replacement), expired-session auto-recovery, and safe form autosave across budgeting, treasury, and accounting portals.",
+    "bullet": true
+  },
+  {
+    "text": "Kubernetes, GitOps & Automated Quality Gates (Argo CD, Kustomize, SOPS, SonarQube, Playwright):",
+    "bullet": true
+  },
+  {
+    "text": "Managed multi-environment config overlays (peentar-config) and .sops.yaml encrypted secrets for 36+ microservices across Mercubuana (16 services), Aori (20 services), and Kimia Farma production clusters (nginx-ingress, cert-manager).",
+    "bullet": true
+  },
+  {
+    "text": "Operated end-to-end GitLab CI/CD to Container Registry to Argo CD ApplicationSet GitOps flows, diagnosing Pod OOM/eviction issues, Redis cache degradation, and internal *.svc.cluster.local vs. public ingress routing for Next.js SSR.",
+    "bullet": true
+  },
+  {
+    "text": "Enforced SonarQube Quality Gates, Checkstyle/PMD, JUnit integration tests, and Playwright E2E tests via isolated git-worktree preflight pipelines—sustaining 1,500+ back-end unit tests, 865+ front-end unit tests, and 0 SonarQube Quality Gate issues.",
+    "bullet": true
+  },
+  {
+    "text": "Maintained legacy Java 8 / WildFly services behind Kong API Gateway with Spring Security OAuth 2.0 (JWT) and containerized Docker deployments.",
+    "bullet": true
+  },
+  {
+    "text": "Full-Stack Web & Mobile Developer — PT Sarana Integrasi Informatika NusantaraSeptember 2023 – December 2024",
+    "bullet": false
+  },
+  {
+    "text": "Led full-stack web and cross-platform mobile development for meeting management, CRM, and retail Point-of-Sale products.",
+    "bullet": false
+  },
+  {
+    "text": "Notulensia & Back-Office CRM Platform (React.js, TypeScript, REST APIs): Built responsive web interfaces and back-office CRM modules for user registration, master data management, and role-based administrator access; integrated Google Meet API, automated WhatsApp/Email reminders, and automated PDF meeting recap generators.",
+    "bullet": true
+  },
+  {
+    "text": "Mobile Point-of-Sale Application (Flutter, Dart, SQLite, Supabase, Firebase, Shorebird): Developed a cross-platform Android & iOS POS application featuring Google Authentication (Firebase), camera-based barcode scanning, real-time gross/net profit tracking, SQLite offline storage with Supabase cloud sync, and Shorebird OTA updates.",
+    "bullet": true
+  },
+  {
+    "text": "Back-End Developer — Ismaya GroupOctober 2022 – August 2023",
+    "bullet": false
+  },
+  {
+    "text": "Engineered core back-end microservices for ISMAYA+ (formerly FOOMA), Ismaya Group's F&B & Lifestyle Super-App (500K+ Downloads, 4.4★ on Google Play Store).",
+    "bullet": false
+  },
+  {
+    "text": "Event Token Payment & Refund Engine (Java, Quarkus, PostgreSQL): Built a secure digital token payment and self-service refund system for live event food stalls, improving checkout speed and transaction reconciliation.",
+    "bullet": true
+  },
+  {
+    "text": "Loyalty, Voucher & Mission Microservices (Apache Kafka, REST APIs): Designed customer segmentation, voucher validation, mission-based reward triggers, and user survey microservices integrated directly into checkout flows.",
+    "bullet": true
+  },
+  {
+    "text": "Back-Office Management APIs: Developed centralized APIs for loyalty rules, user access, and transaction tracking with standardized Swagger/OpenAPI documentation.",
+    "bullet": true
+  },
+  {
+    "text": "Back-End Developer (Intern) — MyRepublic IndonesiaAugust 2022 – October 2022",
+    "bullet": false
+  },
+  {
+    "text": "Authentication & OTP Microservice (Java, Apache Kafka): Developed a secure One-Time Password (OTP) generation and verification API for mobile application login (Stella Project MVP 2) with asynchronous Kafka broker delivery.",
+    "bullet": true
+  },
+  {
+    "text": "Full-Stack Web Developer — FreelanceJanuary 2020 – July 2022",
+    "bullet": false
+  },
+  {
+    "text": "Supply Chain & Sales Monitoring Web Application (PHP MVC, MySQL, JavaScript, Bootstrap): Executed end-to-end requirements analysis, relational database design, and full-stack implementation featuring barcode-based product tracking to digitize daily inventory transactions.",
+    "bullet": true
+  },
+  {
+    "text": "PROJECT EXPERIENCE & AI ENGINEERING R&D",
+    "bullet": false
+  },
+  {
+    "text": "IFSS-2 (Integrated Financial & Student System) — Universitas Mercu Buana (Technical Project Lead)January 2025 – December 2026",
+    "bullet": false
+  },
+  {
+    "text": "Entrusted by management to lead module architecture, coding conventions, and end-to-end delivery across three core enterprise pillars: RAB Budgeting, Financial/Treasury, and General Ledger.",
+    "bullet": false
+  },
+  {
+    "text": "Core 1 — RAB Budgeting & Ceiling Control (Java 21, Spring Boot 3, Next.js, PostgreSQL): Architected Budget Planning (RAB), Pagu Anggaran ceiling enforcement with pessimistic locking, budget transfer/relocation workflows (RAB/Non-RAB), COA Budget Exemptions, and real-time Budget vs. Realization tracking with bulk Excel upload recovery.",
+    "bullet": true
+  },
+  {
+    "text": "Core 2 — Financial Disbursement, Treasury & Billing (Spring Boot 3, Redis, JasperReports, Apache POI, MinIO): Engineered Payment Requests, Cash Advances (CAR), Accountability Reports (LPJ), Petty Cash, Account Transfers, Payment Vouchers (atomic numbering & concurrency locks), Cheque Clearance, Student/Non-Student Billing verification, and automated PDF/Excel financial reports.",
+    "bullet": true
+  },
+  {
+    "text": "Core 3 — General Ledger & Double-Entry Accounting Engine (PostgreSQL, TypeScript, PrimeReact): Developed Manual & Automated Double-Entry Journal Entries, batch JSON/Excel journal imports, General Ledger (GL), Subsidiary Ledger, Trial Balance, Balance Sheet, Profit & Loss, Tax Reports, Cash/Bank Reconciliation, and non-destructive Monthly Book Closing.",
+    "bullet": true
+  },
+  {
+    "text": "Ano POS — Offline-First Multi-Tenant Mobile Point-of-Sale (Published on Google Play Store)March 2024 – Present",
+    "bullet": false
+  },
+  {
+    "text": "Architected and actively maintain an offline-first mobile POS application for MSMEs using Flutter (Dart 3.7), BLoC (bloc_concurrency), PowerSync (SQLite), and Supabase.",
+    "bullet": true
+  },
+  {
+    "text": "Enforced checkout atomicity/idempotency, strict multi-tenant data isolation at the local database level, offline write preservation on logout, and conflict reconciliation for rejected server syncs.",
+    "bullet": true
+  },
+  {
+    "text": "Implemented warehouse-to-store inventory transfer workflows, COGS (HPP) dashboard estimation, camera barcode scanning, Bluetooth thermal receipt printing, and Shorebird OTA code push with automated GitHub Actions release pipelines.",
+    "bullet": true
+  },
+  {
+    "text": "ISMAYA+ (formerly FOOMA) — F&B, Loyalty & Live Event Super-App (500K+ Downloads on Google Play)October 2022 – August 2023",
+    "bullet": false
+  },
+  {
+    "text": "Architected and maintained core back-end microservices (Java Quarkus, Apache Kafka, PostgreSQL) powering customer segmentation, coin/voucher loyalty rewards, mission gamification, and live event digital token payments/refunds.",
+    "bullet": true
+  },
+  {
+    "text": "AI Engineering, Local LLM Inference & Multi-Agent Platform (9Router, omniroute, oMLX)2026",
+    "bullet": false
+  },
+  {
+    "text": "Multi-Provider LLM Routing & Local MLX Inference: Architected a unified AI routing layer (9Router & omniroute) supporting OpenAI/Anthropic protocols across 11+ providers with SQLite fallback chains, semantic caching, and quota pools, paired with local Apple Silicon MLX inference (oMLX) running Qwen3-Coder-30B, DeepSeek-R1, Gemma-4, and Whisper with tiered RAM/SSD KV caching.",
+    "bullet": true
+  },
+  {
+    "text": "Multi-Agent Orchestration, MCP & Custom Extensions: Designed parallel subagent workflows across OpenCode, Claude Code, Codex CLI, Pi Agent, and Hermes Agent (with Telegram gateway and scheduled glab CI/CD cron monitors); integrated MCP servers (stitch, dart, graphify), local code/wiki knowledge graphs (MEX), and a custom TypeScript background pipeline watcher (/bg-watch).",
+    "bullet": true
+  },
+  {
+    "text": "AI Safety & Context Guardrails (db-tool & git-context): Built db-tool, an audited read-only PostgreSQL CLI and web dashboard blocking mutating/DoS queries for safe AI database inspection, alongside git-context to synchronize repository rules (AGENTS.md) and GitLab workflows across local macOS and remote Coder environments.",
+    "bullet": true
+  },
+  {
+    "text": "Infrastructure & Developer Productivity Tooling (k8s-infra, pg-vault, linux-dev-tool, dev-stack)2026",
+    "bullet": false
+  },
+  {
+    "text": "k8s-infra & Cloud-Native Ops: Built a reproducible Kubernetes home-lab stack utilizing kubeadm, Flannel, NGINX Ingress, Argo CD (App-of-Apps), kube-prometheus-stack, and Cloudflare Tunnel.",
+    "bullet": true
+  },
+  {
+    "text": "pg-vault, dev-stack & linux-dev-tool: Created a Python/Bash PostgreSQL backup/restore TUI with SHA-256 archive verification (pg-vault), a local fallback workspace orchestrator (dev-stack), and a modular Linux provisioning CLI (linux-dev-tool).",
+    "bullet": true
+  },
+  {
+    "text": "TECHNICAL SKILLS",
+    "bullet": false
+  },
+  {
+    "text": "Back-End & Enterprise: Java (8 / 21), Spring Boot 3, Quarkus, Spring Security (OAuth 2.0 / JWT), Spring Data JPA (Hibernate), WildFly, OpenFeign, JasperReports, Apache PDFBox, Apache POI, PHP",
+    "bullet": false
+  },
+  {
+    "text": "Front-End & Mobile: Next.js (App Router), React, TypeScript, Flutter / Dart 3.7, BLoC, Zustand, PrimeReact, Tailwind CSS, React Hook Form, Zod",
+    "bullet": false
+  },
+  {
+    "text": "AI Engineering & Agentic Tooling: LLM API Routing (OpenAI/Anthropic Protocols), Local MLX Inference (oMLX), Multi-Agent Orchestration (OpenCode, Claude Code, Codex, Hermes, Pi), MCP (Model Context Protocol), Whisper STT, Context Engineering (AGENTS.md), Knowledge Graphs (graphify, MEX)",
+    "bullet": false
+  },
+  {
+    "text": "Cloud, Kubernetes & DevOps: Kubernetes, Argo CD (GitOps), Kustomize, Helm, SOPS, Docker, GitLab CI/CD, GitHub Actions, Kong API Gateway, Prometheus, OpenTelemetry, SonarQube, Checkstyle, PMD, JUnit, Playwright, Cloudflare Tunnel",
+    "bullet": false
+  },
+  {
+    "text": "Databases, Storage & Messaging: PostgreSQL, MySQL, Redis, PowerSync (SQLite), Supabase, Firebase, Apache Kafka, MinIO Object Storage",
+    "bullet": false
+  },
+  {
+    "text": "EDUCATION, ORGANIZATIONS & CERTIFICATIONS",
+    "bullet": false
+  },
+  {
+    "text": "Bachelor of Education in Electrical Engineering — State University of Surabaya (UNESA)July 2017 – June 2021  |  GPA: 3.62 / 4.00",
+    "bullet": false
+  },
+  {
+    "text": "Thesis: Development of an ESP32-Based Self-Balancing Robot Trainer as Learning Media for Robotic Control Systems.",
+    "bullet": true
+  },
+  {
+    "text": "Organization: Member of Dewo Robotics — State University of Surabaya (2018 – 2021).",
+    "bullet": true
+  },
+  {
+    "text": "Certifications & Achievements: Kawah Edukasi Batch II – Back-End Developer Certification  |  Honorable Mention Champion – National Robotics Competition (KRPAI), 2019.",
+    "bullet": true
+  }
+]

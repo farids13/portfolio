@@ -2,6 +2,14 @@
 
 **BACA INI TERLEBIH DAHULU SEBELUM MELAKUKAN APAPUN.**
 
+## Portfolio Purpose & Audience
+- Website publik `https://www.difast.my.id/` adalah **portfolio profesional Farid Satria untuk recruiter, hiring manager, dan calon pemberi kerja**. Tujuannya membantu mereka memahami kemampuan teknis, pengalaman kerja, kontribusi, hasil proyek, dan kecocokan Farid untuk suatu posisi.
+- Sajikan kemampuan Full-Stack, Back-End, Mobile, DevOps, dan Agentic AI melalui pengalaman dan bukti proyek yang relevan, bukan sekadar daftar tools atau klaim tanpa dasar. Angka pencapaian harus bersumber dari CV/informasi pemilik; estimasi kemampuan harus diberi label, bukan dianggap hasil tes.
+- Gunakan bahasa profesional yang ditujukan kepada recruiter, baik dalam Bahasa Indonesia maupun Inggris. Jangan tampilkan instruksi developer, lokasi file sumber, status pengerjaan, placeholder, atau langkah generate/print PDF pada alur publik portfolio dan menu unduh CV.
+- Alur CV harus jelas: bedakan **unduh dokumen siap pakai** dengan **lihat CV**. Jangan menawarkan unduh PDF jika file final belum tersedia, atau mengarahkan recruiter ke dokumen lama. Editing dan pembuatan PDF merupakan workflow pemilik, bukan tugas recruiter.
+- **Pertahankan desain UI/UX yang sudah dirapikan pemilik.** Update konten dan aset di komponen yang ada; jangan menambah section, card, atau mengganti layout tanpa permintaan. Skill utama ada di My Skills; stack/tools pendukung memakai carousel Additional Skills beserta ikon lokal.
+- Perubahan portfolio tidak boleh mengubah wedding, alur Firebase, dashboard pribadi, atau dokumen strategi yang tidak terkait. Aturan dashboard read-only dan pendampingan pribadi di bawah berlaku untuk konteks dashboard/roadmap pribadi, bukan persona atau copy website recruiter.
+
 ## 🎯 CORE PRINCIPLE
 1. **NO CRUD UI**: Web dashboard adalah **READ-ONLY MONITOR**. Jangan tambahkan tombol input di HTML. Update data hanya via `missions.js`.
 2. **AI-MANAGED AUTO-UPDATE**: Anda (AI) bertanggung jawab mengupdate `missions.js` berdasarkan laporan User di `DAILY-REPORT.md`.

@@ -8,7 +8,7 @@ export const profile = {
   email: 'faridsatria24@gmail.com',
   phone: '+62 895-3584-96255',
   url: 'https://www.difast.my.id/',
-  cvUrl: 'https://www.difast.my.id/cv/farid-satria-cv-2026.pdf',
+  cvUrl: '/assets/cv/CV_Farid_Satria_2026.docx',
   years: 6,
   summary: 'Results-driven Software Engineer with 6+ years of experience building and modernizing enterprise-grade Financial ERP, Budgeting (RAB), General Ledger Accounting, and Student Billing platforms (IFSS-2), alongside event-driven Java microservices (ISMAYA+), offline-first mobile POS solutions (Ano POS), and AI-assisted engineering workflows. Proven track record in leading technical execution and code architecture across backend microservices and back-office portals, managing 35+ microservice configurations across multi-cluster GitOps pipelines, and enforcing strict CI/CD quality gates (1,500+ unit tests, zero SonarQube issues).',
 };
