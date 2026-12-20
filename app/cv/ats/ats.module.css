@@ -1,0 +1,228 @@
+.preview {
+  min-height: 100vh;
+  padding: 24px 16px 48px;
+  background: #e9eaec;
+  color: #1e293b;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.toolbar {
+  max-width: 210mm;
+  margin: 0 auto 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+}
+
+.toolbarActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.toolbar button,
+.downloadButton {
+  padding: 10px 18px;
+  background: #171717;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.toolbar a:not(.downloadButton) {
+  color: #171717;
+  text-decoration: underline;
+}
+
+.langSwitch {
+  display: inline-flex;
+  border: 1px solid #171717;
+  border-radius: 5px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.toolbar .langButton {
+  padding: 9px 12px;
+  background: transparent;
+  color: #171717;
+  border-radius: 0;
+  font-weight: 600;
+  font-size: 12px;
+  border: 0;
+}
+
+.toolbar .langButtonActive {
+  background: #171717;
+  color: #fff;
+}
+
+.note {
+  max-width: 210mm;
+  margin: 0 auto 16px;
+  color: #475569;
+  font-size: 12px;
+}
+
+.sheet {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 15mm 16mm;
+  background: #fff;
+  box-shadow: 0 4px 24px #00000016;
+}
+
+.name {
+  margin: 0 0 4px;
+  font-size: 27px;
+  font-weight: 800;
+  line-height: 1.15;
+  color: #0f172a;
+}
+
+.roleSubtitle {
+  margin: 0 0 6px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #1e40af;
+}
+
+.contacts {
+  margin: 0 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #cbd5e1;
+  font-size: 12px;
+  color: #475569;
+  overflow-wrap: anywhere;
+}
+
+.sectionHeading {
+  margin: 16px 0 8px;
+  padding-bottom: 3px;
+  border-bottom: 1.5px solid #1e40af;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+  color: #1e40af;
+  break-after: avoid;
+}
+
+.summary {
+  margin: 0 0 8px;
+  color: #1e293b;
+}
+
+.skillRow {
+  margin: 0 0 6px;
+  color: #1e293b;
+}
+
+.skillLabel {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.entryHeader {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 4px 16px;
+  margin: 12px 0 4px;
+  font-size: 13.5px;
+  line-height: 1.35;
+  break-after: avoid;
+}
+
+.entryTitle {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.entrySep {
+  font-weight: 400;
+  color: #475569;
+}
+
+.entryOrg {
+  font-weight: 700;
+  color: #1e40af;
+}
+
+.entryDate {
+  font-size: 12px;
+  font-style: italic;
+  font-weight: 400;
+  color: #475569;
+  white-space: nowrap;
+}
+
+.entrySummary {
+  margin: 0 0 6px;
+  font-style: italic;
+  color: #475569;
+  break-after: avoid;
+}
+
+.bullet {
+  position: relative;
+  margin: 0 0 5px;
+  padding-left: 16px;
+  color: #1e293b;
+}
+
+.bullet::before {
+  content: '•';
+  position: absolute;
+  left: 4px;
+  color: #0f172a;
+}
+
+@media screen and (max-width: 640px) {
+  .sheet {
+    padding: 20px 16px;
+  }
+
+  .entryHeader {
+    flex-wrap: wrap;
+  }
+
+  .entryDate {
+    white-space: normal;
+  }
+}
+
+@page ats-cv {
+  size: A4;
+  margin: 14mm 15mm;
+}
+
+@media print {
+  .preview {
+    padding: 0;
+    background: #fff;
+  }
+
+  .toolbar,
+  .note {
+    display: none;
+  }
+
+  .sheet {
+    page: ats-cv;
+    max-width: none;
+    padding: 0;
+    box-shadow: none;
+  }
+}

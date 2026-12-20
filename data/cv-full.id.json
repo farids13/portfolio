@@ -16,7 +16,7 @@
     "bullet": false
   },
   {
-    "text": "Software Engineer berorientasi hasil dengan 6+ tahun pengalaman profesional di Jakarta dan Surabaya dalam membangun serta memodernisasi platform Financial ERP, Budgeting (RAB), General Ledger Accounting, dan Student Billing berskala enterprise (IFSS-2), di samping microservice Java berbasis event, aplikasi POS mobile offline-first, serta alur kerja engineering berbasis AI. Menguasai Java (Spring Boot, Quarkus), Next.js / React (TypeScript), Flutter (Dart), PostgreSQL, Redis, Kubernetes / Argo CD, serta AI Engineering (AI Gateway & Efisiensi Token, Inferensi Lokal MLX, MCP, Orkestrasi Multi-Agent, Tata Kelola Konteks Markdown). Berpengalaman memimpin eksekusi teknis dan arsitektur kode di microservice backend maupun portal back-office, mengelola 35+ konfigurasi microservice di pipeline GitOps multi-cluster, serta menjaga quality gate CI/CD secara ketat (1.500+ unit test, nol isu SonarQube).",
+    "text": "Senior Full-Stack & Back-End Software Engineer dengan 6+ tahun pengalaman profesional di Jakarta dan Surabaya dalam membangun serta memodernisasi platform Financial ERP, Budgeting (RAB), General Ledger Accounting, dan Student Billing berskala enterprise (IFSS-2), di samping microservice Java berbasis event, aplikasi POS mobile offline-first, serta alur kerja engineering berbasis AI. Menguasai Java (Spring Boot, Quarkus), Next.js / React (TypeScript), Flutter (Dart), PostgreSQL, Redis, Kubernetes / Argo CD, serta AI Engineering (AI Gateway & Efisiensi Token, Inferensi Lokal MLX, MCP, Orkestrasi Multi-Agent, Tata Kelola Konteks Markdown). Berpengalaman memimpin eksekusi teknis dan arsitektur kode di microservice backend maupun portal back-office, mengelola 35+ konfigurasi microservice di pipeline GitOps multi-cluster, serta menjaga quality gate CI/CD secara ketat (1.500+ unit test, nol isu SonarQube).",
     "bullet": false
   },
   {
@@ -44,7 +44,7 @@
     "bullet": true
   },
   {
-    "text": "GitOps, Operasi Multi-Cluster & Quality Gate: Mengelola GitLab CI/CD dan Argo CD GitOps (.sops.yaml, overlay Kustomize) untuk 36+ service di cluster Mercubuana, Aori, dan Kimia Farma—menjaga 1.500+ test back-end, 865+ test front-end, E2E Playwright, dan 0 isu SonarQube Quality Gate.",
+    "text": "GitOps, Operasi Multi-Cluster & Quality Gate: Mengelola GitLab CI/CD dan Argo CD GitOps (.sops.yaml, overlay Kustomize) untuk 36+ service di cluster Mercubuana, Aori, dan Kimia Farma—menjaga 1.500+ test back-end, 865+ test front-end, test E2E Playwright, serta lolos SonarQube Quality Gate dengan nol isu.",
     "bullet": true
   },
   {
@@ -68,7 +68,7 @@
     "bullet": true
   },
   {
-    "text": "Memelihara layanan legacy Java / WildFly di belakang Kong API Gateway dengan Spring Security OAuth 2.0 (JWT) serta deployment kontainer Docker.",
+    "text": "Layanan Legacy Java / WildFly & API Gateway: Memelihara layanan legacy Java / WildFly di belakang Kong API Gateway dengan Spring Security OAuth 2.0 (JWT) serta deployment kontainer Docker.",
     "bullet": true
   },
   {
@@ -136,15 +136,15 @@
     "bullet": false
   },
   {
-    "text": "Merancang dan memelihara aplikasi POS mobile offline-first untuk UMKM menggunakan Flutter (Dart), BLoC (bloc_concurrency), PowerSync (SQLite), dan Supabase.",
+    "text": "Arsitektur Mobile Offline-First (Flutter, Dart, BLoC, PowerSync, SQLite, Supabase): Merancang dan memelihara aplikasi POS mobile offline-first untuk UMKM.",
     "bullet": true
   },
   {
-    "text": "Menerapkan atomisitas/idempotensi checkout, isolasi data multi-tenant secara ketat di level database lokal, penyimpanan data tulis offline saat logout, serta rekonsiliasi konflik untuk sinkronisasi server yang ditolak.",
+    "text": "Isolasi Multi-Tenant & Integritas Sinkronisasi: Menerapkan atomisitas/idempotensi checkout, isolasi data multi-tenant secara ketat di level database lokal, penyimpanan data tulis offline saat logout, serta rekonsiliasi konflik untuk sinkronisasi server yang ditolak.",
     "bullet": true
   },
   {
-    "text": "Mengimplementasikan alur transfer stok gudang ke toko, dashboard estimasi HPP (COGS), pemindaian barcode kamera, pencetakan struk thermal Bluetooth, serta Shorebird OTA dengan pipeline rilis otomatis GitHub Actions.",
+    "text": "Inventori, HPP & Pipeline Rilis OTA: Mengimplementasikan alur transfer stok gudang ke toko, dashboard estimasi HPP (COGS), pemindaian barcode kamera, pencetakan struk thermal Bluetooth, serta Shorebird OTA dengan pipeline rilis otomatis GitHub Actions.",
     "bullet": true
   },
   {
@@ -152,7 +152,23 @@
     "bullet": false
   },
   {
-    "text": "Merancang dan memelihara microservice back-end inti (Java Quarkus, Apache Kafka, PostgreSQL) yang mendukung segmentasi pelanggan, reward loyalty koin/voucher, gamifikasi misi, serta pembayaran dan refund token digital pada live event.",
+    "text": "Sistem Back-Office & Customer Group: Mengembangkan dan mengelola sistem segmentasi customer group yang mengaktifkan reward koin, voucher, survei, dan widget misi sekaligus menyederhanakan pengaturan aplikasi per kelompok pengguna.",
+    "bullet": true
+  },
+  {
+    "text": "Sistem Voucher & Integrasi Transaksi: Merancang dan mengimplementasikan sistem voucher diskon pengguna, mekanisme penerapan diskon belanja, validasi voucher, serta integrasi langsung ke alur transaksi.",
+    "bullet": true
+  },
+  {
+    "text": "Sistem Misi & Survei Pengguna: Berkontribusi pada pengembangan sistem misi pengguna yang memberikan reward voucher saat misi selesai, serta merancang sistem survei untuk pengumpulan feedback bagi tim bisnis.",
+    "bullet": true
+  },
+  {
+    "text": "Mesin Pembayaran Token & Refund Live Event: Membangun sistem pembayaran token digital dan refund mandiri yang aman untuk tenant makanan di acara live event guna mempercepat checkout dan rekonsiliasi transaksi.",
+    "bullet": true
+  },
+  {
+    "text": "Microservice & Dokumentasi API (Java Quarkus, Apache Kafka, PostgreSQL): Mengembangkan layanan berbasis arsitektur microservice dan pemrosesan data event-driven dengan Kafka/PostgreSQL serta dokumentasi API terstandarisasi menggunakan Swagger/OpenAPI.",
     "bullet": true
   },
   {

@@ -9,10 +9,11 @@ export const profile = {
   phone: '+62 895-3584-96255',
   url: 'https://www.difast.my.id/',
   cvUrl: '/assets/cv/CV_Farid_Satria_2026.docx',
+  cvUrlId: '/assets/cv/CV_Farid_Satria_2026_ID.docx',
   cvPdfUrl: '/assets/cv/CV_Farid_Satria_2026.pdf',
   cvPdfUrlId: '/assets/cv/CV_Farid_Satria_2026_ID.pdf',
   years: 6,
-  summary: 'Results-driven Software Engineer with 6+ years of experience building and modernizing enterprise-grade Financial ERP, Budgeting (RAB), General Ledger Accounting, and Student Billing platforms (IFSS-2), alongside event-driven Java microservices (ISMAYA+), offline-first mobile POS solutions (Ano POS), and AI-assisted engineering workflows. Proven track record in leading technical execution and code architecture across backend microservices and back-office portals, managing 35+ microservice configurations across multi-cluster GitOps pipelines, and enforcing strict CI/CD quality gates (1,500+ unit tests, zero SonarQube issues).',
+  summary: 'Senior Full-Stack & Back-End Software Engineer with 6+ years of experience building and modernizing enterprise-grade Financial ERP, Budgeting (RAB), General Ledger Accounting, and Student Billing platforms (IFSS-2), alongside event-driven Java microservices (ISMAYA+), offline-first mobile POS solutions (Ano POS), and AI-assisted engineering workflows. Proven track record in leading technical execution and code architecture across backend microservices and back-office portals, managing 35+ microservice configurations across multi-cluster GitOps pipelines, and enforcing strict CI/CD quality gates (1,500+ unit tests, zero SonarQube issues).',
 };
 
 export const experience = [
@@ -24,7 +25,7 @@ export const experience = [
       text('Led end-to-end technical execution, architecture standards, and legacy modernization into 35+ domain-separated Spring Boot / Java microservices for IFSS-2 (Universitas Mercu Buana) with REST APIs, OpenAPI/Swagger, and OAuth 2.0 / JWT.', 'Memimpin eksekusi teknis end-to-end, standar arsitektur, dan modernisasi modul legacy menjadi 35+ microservice Spring Boot / Java berbasis domain untuk IFSS-2 (Universitas Mercu Buana) dengan REST API, OpenAPI/Swagger, dan OAuth 2.0 / JWT.'),
       text('Directed delivery of IFSS-2’s three core financial pillars—RAB Budgeting & Ceiling Control, Treasury & Student Billing, and Double-Entry General Ledger with non-destructive Monthly Closing (technical breakdown in Projects).', 'Mengarahkan delivery tiga pilar keuangan inti IFSS-2—Penganggaran RAB & Pagu Anggaran, Treasury & Tagihan Mahasiswa, serta General Ledger Double-Entry dengan Tutup Buku Bulanan non-destruktif (rincian pada bagian Proyek).'),
       text('Standardized enterprise ERP back-office portals in Next.js App Router / TypeScript (React Hook Form, Zod, Zustand, PrimeReact, Tailwind CSS) with MinIO storage, Redis caching, and JasperReports / Apache POI exports.', 'Menstandarisasi portal back-office ERP menggunakan Next.js App Router / TypeScript (React Hook Form, Zod, Zustand, PrimeReact, Tailwind CSS) terintegrasi MinIO, Redis cache, serta ekspor JasperReports / Apache POI.'),
-      text('Managed GitLab CI/CD and Argo CD GitOps for 36+ services across Mercubuana, Aori, and Kimia Farma clusters—sustaining 1,500+ backend tests, 865+ frontend tests, Playwright E2E, and 0 SonarQube issues.', 'Mengelola GitLab CI/CD dan Argo CD GitOps untuk 36+ service di cluster Mercubuana, Aori, dan Kimia Farma—menjaga 1.500+ test backend, 865+ test frontend, E2E Playwright, dan 0 isu SonarQube.'),
+      text('Managed GitLab CI/CD and Argo CD GitOps for 36+ services across Mercubuana, Aori, and Kimia Farma clusters—sustaining 1,500+ backend tests, 865+ frontend tests, Playwright E2E tests, and passing SonarQube Quality Gates with zero issues.', 'Mengelola GitLab CI/CD dan Argo CD GitOps untuk 36+ service di cluster Mercubuana, Aori, dan Kimia Farma—menjaga 1.500+ test backend, 865+ test frontend, test E2E Playwright, serta lolos SonarQube Quality Gate dengan nol isu.'),
       text('Operated as an AI Agent Manager orchestrating multi-agent workflows and an AI Gateway across 11+ LLM providers (9Router, OpenCode, Claude Code, Codex, Hermes, Pi)—optimizing token efficiency, quota pools, fallback chains, semantic caching, and Markdown context governance (AGENTS.md / manage.md).', 'Berperan sebagai AI Agent Manager yang mengorkestrasi alur multi-agent dan AI Gateway di 11+ provider LLM (9Router, OpenCode, Claude Code, Codex, Hermes, Pi)—mengoptimalkan efisiensi token, quota pool, fallback chain, semantic caching, serta tata kelola konteks Markdown (AGENTS.md / manage.md).'),
     ],
   },
@@ -39,7 +40,11 @@ export const experience = [
   {
     role: 'Back-End Developer', company: 'Ismaya Group',
     period: text('October 2022 – August 2023', 'Oktober 2022 – Agustus 2023'),
-    bullets: [text('Engineered core Java Quarkus, Apache Kafka, and PostgreSQL microservices for ISMAYA+ (formerly FOOMA), with 500K+ Downloads on Google Play (4.4★): live event token payment and self-service refunds, customer segmentation, loyalty coins/vouchers, mission gamification, and back-office APIs.', 'Mengembangkan microservice inti Java Quarkus, Apache Kafka, dan PostgreSQL untuk ISMAYA+ (sebelumnya FOOMA), dengan 500K+ unduhan di Google Play (4.4★): pembayaran token live event dan refund mandiri, segmentasi pelanggan, loyalty coin/voucher, gamifikasi misi, serta API back-office.')],
+    bullets: [
+      text('Built Back-Office & Customer Group segmentation systems for ISMAYA+ (formerly FOOMA, 500K+ Downloads, 4.4★) powering coin rewards, vouchers, surveys, and mission widgets with per-group configuration.', 'Membangun sistem Back-Office & segmentasi Customer Group untuk ISMAYA+ (sebelumnya FOOMA, 500K+ unduhan, rating 4.4★) yang mengaktifkan reward koin, voucher, survei, dan widget misi dengan konfigurasi per kelompok pengguna.'),
+      text('Designed discount voucher validation and checkout integration, contributed to mission voucher rewards, built a user survey feedback system, and engineered live event digital token payments and self-service refunds.', 'Merancang validasi voucher diskon dan integrasinya ke alur transaksi, berkontribusi pada sistem misi berhadiah voucher, membangun sistem survei feedback pengguna, serta mengembangkan pembayaran token digital dan refund mandiri untuk live event.'),
+      text('Delivered event-driven microservices in Java Quarkus, Apache Kafka, and PostgreSQL with standardized Swagger/OpenAPI documentation.', 'Mengembangkan microservice event-driven menggunakan Java Quarkus, Apache Kafka, dan PostgreSQL lengkap dengan dokumentasi Swagger/OpenAPI.'),
+    ],
   },
   {
     role: 'Back-End Developer (Intern)', company: 'MyRepublic Indonesia',
@@ -72,8 +77,8 @@ export const projects = [
     id: 'ismaya-plus', shortTitle: 'ISMAYA+ (formerly FOOMA)', title: 'ISMAYA+ (formerly FOOMA) — F&B, Loyalty & Live Event Super-App',
     image: '/images/job-2.webp', period: text('2022 – 2023', '2022 – 2023'),
     attribution: text('Ismaya Group · 500K+ Downloads on Google Play (4.4★)', 'Ismaya Group · 500K+ unduhan di Google Play (4.4★)'),
-    description: text('Event-driven microservices for loyalty rewards, vouchers, missions, and live event token payments and refunds.', 'Microservice event-driven untuk loyalty reward, voucher, misi, serta pembayaran dan refund token live event.'),
-    stack: ['Java', 'Quarkus', 'Apache Kafka', 'PostgreSQL'],
+    description: text('Customer group segmentation, discount voucher validation & checkout integration, mission voucher rewards, user feedback surveys, and live event token payments and self-service refunds.', 'Segmentasi customer group, validasi voucher diskon & integrasi checkout, sistem misi berhadiah voucher, survei feedback pengguna, serta pembayaran token dan refund mandiri pada live event.'),
+    stack: ['Java', 'Quarkus', 'Apache Kafka', 'PostgreSQL', 'Swagger/OpenAPI'],
   },
   {
     id: 'ai-engineering', shortTitle: 'AI Engineering & Multi-Agent', title: 'AI Engineering, Local LLM Inference & Multi-Agent Platform',
