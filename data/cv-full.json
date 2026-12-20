@@ -16,7 +16,7 @@
     "bullet": false
   },
   {
-    "text": "Results-driven Software Engineer with 6+ years of experience building and modernizing enterprise-grade Financial ERP, Budgeting (RAB), General Ledger Accounting, and Student Billing platforms (IFSS-2), alongside event-driven Java microservices, offline-first mobile POS solutions, and AI-assisted engineering workflows. Proficient in Java (Java 8/21, Spring Boot 3, Quarkus), Next.js / React (TypeScript), Flutter (Dart), PostgreSQL, Redis, Kubernetes / Argo CD, and AI Engineering (AI Gateway & Token Optimization, Local MLX Inference, MCP, Multi-Agent Orchestration, Markdown Context Governance). Proven track record in leading technical execution and code architecture across backend microservices and back-office portals, managing 35+ microservice configurations across multi-cluster GitOps pipelines, and enforcing strict CI/CD quality gates (1,500+ unit tests, zero SonarQube issues).",
+    "text": "Results-driven Software Engineer with 6+ years of experience building and modernizing enterprise-grade Financial ERP, Budgeting (RAB), General Ledger Accounting, and Student Billing platforms (IFSS-2), alongside event-driven Java microservices, offline-first mobile POS solutions, and AI-assisted engineering workflows. Proficient in Java (Spring Boot, Quarkus), Next.js / React (TypeScript), Flutter (Dart), PostgreSQL, Redis, Kubernetes / Argo CD, and AI Engineering (AI Gateway & Token Optimization, Local MLX Inference, MCP, Multi-Agent Orchestration, Markdown Context Governance). Proven track record in leading technical execution and code architecture across backend microservices and back-office portals, managing 35+ microservice configurations across multi-cluster GitOps pipelines, and enforcing strict CI/CD quality gates (1,500+ unit tests, zero SonarQube issues).",
     "bullet": false
   },
   {
@@ -32,67 +32,23 @@
     "bullet": false
   },
   {
-    "text": "Enterprise Microservices Modernization & Core Financial Architecture (Java 21, Spring Boot 3, PostgreSQL, Redis, MinIO):",
+    "text": "Technical Leadership & Microservices Modernization: Led architecture standards and migration of legacy modules into 35+ domain-separated Spring Boot (Java) microservices with standardized REST APIs, Swagger/OpenAPI docs, and OAuth 2.0 / JWT security.",
     "bullet": true
   },
   {
-    "text": "Enterprise Microservices Modernization: Led and executed the migration of legacy modules into domain-separated Spring Boot 3 (Java 21) microservices (accounting, authentication, student, organization, partner, HR, governance, address, and notification services) with standardized REST APIs, Swagger/OpenAPI docs, and OAuth 2.0 / JWT security.",
+    "text": "Core Financial & Accounting Delivery: Directed end-to-end delivery of IFSS-2's three core enterprise pillars—RAB Budgeting & Ceiling Control, Treasury & Student Billing, and Double-Entry General Ledger with non-destructive Monthly Closing (detailed in Project Experience).",
     "bullet": true
   },
   {
-    "text": "Budget Planning & Control (RAB System): Engineered end-to-end Budget Planning (RAB), budget ceiling management (Pagu Anggaran) with pessimistic locking, budget transfer/relocation workflows (including non-RAB/repeated transfers), and real-time Budget vs. Realization monitoring with bulk Excel upload recovery.",
+    "text": "Enterprise Back-Office Portals: Standardized Next.js (App Router) and TypeScript portals (React Hook Form, Zod, Zustand, PrimeReact, Tailwind CSS) integrated with MinIO object storage, Redis caching, safe form autosave, and JasperReports / Apache POI exports.",
     "bullet": true
   },
   {
-    "text": "Financial Disbursement & Multi-Level Approval Engine: Built core financial transaction workflows—Payment Requests, Cash Advances (CAR & limit validation), Accountability Reports (LPJ), Petty Cash, Account Transfers, Payment Vouchers, and Cheque Clearance—supporting multi-level approvals, auto-save concurrency protection, and atomic voucher numbering.",
+    "text": "GitOps, Multi-Cluster Ops & Quality Gates: Operated GitLab CI/CD and Argo CD GitOps (.sops.yaml secrets, Kustomize overlays) for 36+ services across Mercubuana, Aori, and Kimia Farma clusters—sustaining 1,500+ back-end tests, 865+ front-end tests, Playwright E2E, and 0 SonarQube Quality Gate issues.",
     "bullet": true
   },
   {
-    "text": "Core Accounting, General Ledger (GL) & Period Closing: Implemented Manual & Automated Double-Entry Journal Entries, batch JSON/Excel journal imports, General Ledger (Buku Besar), Subsidiary Ledger (Buku Besar Pembantu), Trial Balance, Balance Sheet, Profit & Loss, Tax Reports, Cash/Bank Reconciliation, and non-destructive Monthly Book Closing.",
-    "bullet": true
-  },
-  {
-    "text": "Student & Non-Student Billing Cycle: Developed verification, monitoring, and reporting flows for Student Invoices, Student Payment Receipts, External Invoices, and Non-Student Receipts with location-scoped RBAC access control, Redis distributed caching, and JasperReports / Apache POI PDF & Excel exports.",
-    "bullet": true
-  },
-  {
-    "text": "Back-Office Enterprise Web Front-End (Next.js App Router, React, TypeScript, PrimeReact, Tailwind CSS, Zustand):",
-    "bullet": true
-  },
-  {
-    "text": "Built and standardized complex ERP back-office UI modules using Next.js (App Router), TypeScript, React Hook Form, Zod, Zustand, PrimeReact, and Tailwind CSS, featuring URL-persisted filters, lazy-loaded remote dropdowns, standardized Rupiah/accounting displays, and skeleton loading states.",
-    "bullet": true
-  },
-  {
-    "text": "Integrated MinIO object storage (presigned URLs, multipart uploads with progress tracking, corrupted-file detection, and audited replacement), expired-session auto-recovery, and safe form autosave across budgeting, treasury, and accounting portals.",
-    "bullet": true
-  },
-  {
-    "text": "Kubernetes, GitOps & Automated Quality Gates (Argo CD, Kustomize, SOPS, SonarQube, Playwright):",
-    "bullet": true
-  },
-  {
-    "text": "Managed multi-environment config overlays (peentar-config) and .sops.yaml encrypted secrets for 36+ microservices across Mercubuana (16 services), Aori (20 services), and Kimia Farma production clusters (nginx-ingress, cert-manager).",
-    "bullet": true
-  },
-  {
-    "text": "Operated end-to-end GitLab CI/CD to Container Registry to Argo CD ApplicationSet GitOps flows, diagnosing Pod OOM/eviction issues, Redis cache degradation, and internal *.svc.cluster.local vs. public ingress routing for Next.js SSR.",
-    "bullet": true
-  },
-  {
-    "text": "Enforced SonarQube Quality Gates, Checkstyle/PMD, JUnit integration tests, and Playwright E2E tests via isolated git-worktree preflight pipelines—sustaining 1,500+ back-end unit tests, 865+ front-end unit tests, and 0 SonarQube Quality Gate issues.",
-    "bullet": true
-  },
-  {
-    "text": "Maintained legacy Java 8 / WildFly services behind Kong API Gateway with Spring Security OAuth 2.0 (JWT) and containerized Docker deployments.",
-    "bullet": true
-  },
-  {
-    "text": "AI Agent Manager & AI Gateway Optimization (Multi-Agent Orchestration, Token Efficiency & Context Governance):",
-    "bullet": true
-  },
-  {
-    "text": "Managed and orchestrated parallel AI engineering agents across feature delivery and preflight verification using an AI Gateway architecture across 11+ LLM providers (with tools such as 9Router, OpenCode, Claude Code, Codex, Hermes, and Pi)—optimizing token efficiency, model selection, quota pools, fallback chains, semantic caching, and structured Markdown documentation & context governance (AGENTS.md / manage.md) for cost-effective and consistent execution.",
+    "text": "AI Agent Manager & AI Gateway Optimization: Managed parallel AI engineering agents and an AI Gateway architecture across 11+ LLM providers (9Router, OpenCode, Claude Code, Codex, Hermes, Pi)—optimizing token efficiency, model selection, quota pools, fallback chains, semantic caching, and Markdown context governance (AGENTS.md / manage.md).",
     "bullet": true
   },
   {
@@ -109,6 +65,10 @@
   },
   {
     "text": "Mobile Point-of-Sale Application (Flutter, Dart, SQLite, Supabase, Firebase, Shorebird): Developed a cross-platform Android & iOS POS application featuring Google Authentication (Firebase), camera-based barcode scanning, real-time gross/net profit tracking, SQLite offline storage with Supabase cloud sync, and Shorebird OTA updates.",
+    "bullet": true
+  },
+  {
+    "text": "Maintained legacy Java / WildFly services behind Kong API Gateway with Spring Security OAuth 2.0 (JWT) and containerized Docker deployments.",
     "bullet": true
   },
   {
@@ -160,11 +120,11 @@
     "bullet": false
   },
   {
-    "text": "Core 1 — RAB Budgeting & Ceiling Control (Java 21, Spring Boot 3, Next.js, PostgreSQL): Architected Budget Planning (RAB), Pagu Anggaran ceiling enforcement with pessimistic locking, budget transfer/relocation workflows (RAB/Non-RAB), COA Budget Exemptions, and real-time Budget vs. Realization tracking with bulk Excel upload recovery.",
+    "text": "Core 1 — RAB Budgeting & Ceiling Control (Java, Spring Boot, Next.js, PostgreSQL): Architected Budget Planning (RAB), Pagu Anggaran ceiling enforcement with pessimistic locking, budget transfer/relocation workflows (RAB/Non-RAB), COA Budget Exemptions, and real-time Budget vs. Realization tracking with bulk Excel upload recovery.",
     "bullet": true
   },
   {
-    "text": "Core 2 — Financial Disbursement, Treasury & Billing (Spring Boot 3, Redis, JasperReports, Apache POI, MinIO): Engineered Payment Requests, Cash Advances (CAR), Accountability Reports (LPJ), Petty Cash, Account Transfers, Payment Vouchers (atomic numbering & concurrency locks), Cheque Clearance, Student/Non-Student Billing verification, and automated PDF/Excel financial reports.",
+    "text": "Core 2 — Financial Disbursement, Treasury & Billing (Spring Boot, Redis, JasperReports, Apache POI, MinIO): Engineered Payment Requests, Cash Advances (CAR), Accountability Reports (LPJ), Petty Cash, Account Transfers, Payment Vouchers (atomic numbering & concurrency locks), Cheque Clearance, Student/Non-Student Billing verification, and automated PDF/Excel financial reports.",
     "bullet": true
   },
   {
@@ -176,7 +136,7 @@
     "bullet": false
   },
   {
-    "text": "Architected and actively maintain an offline-first mobile POS application for MSMEs using Flutter (Dart 3.7), BLoC (bloc_concurrency), PowerSync (SQLite), and Supabase.",
+    "text": "Architected and actively maintain an offline-first mobile POS application for MSMEs using Flutter (Dart), BLoC (bloc_concurrency), PowerSync (SQLite), and Supabase.",
     "bullet": true
   },
   {
@@ -228,11 +188,11 @@
     "bullet": false
   },
   {
-    "text": "Back-End & Enterprise: Java (8 / 21), Spring Boot 3, Quarkus, Spring Security (OAuth 2.0 / JWT), Spring Data JPA (Hibernate), WildFly, OpenFeign, JasperReports, Apache PDFBox, Apache POI, PHP",
+    "text": "Back-End & Enterprise: Java, Spring Boot, Quarkus, Spring Security (OAuth 2.0 / JWT), Spring Data JPA (Hibernate), WildFly, OpenFeign, JasperReports, Apache PDFBox, Apache POI, PHP",
     "bullet": false
   },
   {
-    "text": "Front-End & Mobile: Next.js (App Router), React, TypeScript, Flutter / Dart 3.7, BLoC, Zustand, PrimeReact, Tailwind CSS, React Hook Form, Zod",
+    "text": "Front-End & Mobile: Next.js (App Router), React, TypeScript, Flutter / Dart, BLoC, Zustand, PrimeReact, Tailwind CSS, React Hook Form, Zod",
     "bullet": false
   },
   {

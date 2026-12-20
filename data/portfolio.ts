@@ -21,20 +21,20 @@ export const experience = [
     company: 'PT Buana Varia Komputama (PT Harmonix Teknologi Peentar)',
     period: text('January 2025 – December 2026', 'Januari 2025 – Desember 2026'),
     bullets: [
-      text('Delegated by engineering management to lead end-to-end technical execution, code style/architecture standards, and core IFSS-2 delivery for Universitas Mercu Buana across 35+ enterprise microservices.', 'Dipercaya manajemen engineering untuk memimpin eksekusi teknis end-to-end, standar kode/arsitektur, dan delivery fitur inti IFSS-2 Universitas Mercu Buana pada 35+ microservice enterprise.'),
-      text('Modernized legacy modules into domain-separated Spring Boot 3 / Java 21 microservices: accounting, authentication, student, organization, partner, HR, governance, address, and notification; REST APIs, OpenAPI/Swagger, OAuth 2.0 / JWT.', 'Memodernisasi modul legacy menjadi microservice Spring Boot 3 / Java 21 berbasis domain: accounting, authentication, student, organization, partner, HR, governance, address, dan notification; REST API, OpenAPI/Swagger, OAuth 2.0 / JWT.'),
-      text('Built RAB planning and budget ceiling pessimistic locking, RAB/Non-RAB transfers, Payment Requests, Cash Advances (CAR), LPJ, Petty Cash, Payment Vouchers with atomic numbering/concurrency locks, and Cheque Clearance.', 'Membangun perencanaan RAB dan pessimistic locking pagu anggaran, transfer RAB/Non-RAB, Payment Request, Cash Advance (CAR), LPJ, Petty Cash, Payment Voucher dengan penomoran atomik/concurrency lock, serta Cheque Clearance.'),
-      text('Delivered double-entry journals, General Ledger, Subledger, Trial Balance, Balance Sheet, Profit & Loss, Tax Reports, Cash/Bank Reconciliation, Student Billing, and non-destructive Monthly Closing.', 'Mengembangkan jurnal double-entry, General Ledger, Subledger, Trial Balance, Balance Sheet, Profit & Loss, laporan pajak, rekonsiliasi kas/bank, tagihan mahasiswa, dan Monthly Closing non-destruktif.'),
-      text('Built Next.js App Router / TypeScript portals with React Hook Form, Zod, Zustand, PrimeReact, and Tailwind CSS; integrated MinIO, Redis, JasperReports, and Apache POI.', 'Membangun portal Next.js App Router / TypeScript dengan React Hook Form, Zod, Zustand, PrimeReact, dan Tailwind CSS; mengintegrasikan MinIO, Redis, JasperReports, serta Apache POI.'),
-      text('Managed GitLab CI/CD and Argo CD GitOps for 36+ services across Mercubuana, Aori, and Kimia Farma clusters; enforced SonarQube quality gates with 1,500+ backend tests, 865+ frontend tests, zero SonarQube issues, and Playwright E2E tests.', 'Mengelola GitLab CI/CD dan Argo CD GitOps untuk 36+ service di cluster Mercubuana, Aori, serta Kimia Farma; menerapkan quality gate SonarQube dengan 1.500+ test backend, 865+ test frontend, nol isu SonarQube, serta test E2E Playwright.'),
-      text('Operated as an AI Agent Manager orchestrating multi-agent engineering workflows and an AI Gateway across 11+ LLM providers (using tools such as 9Router, OpenCode, Claude Code, Codex, Hermes, and Pi)—optimizing token efficiency, model selection, quota pools, fallback chains, semantic caching, and structured Markdown documentation & context governance (AGENTS.md / manage.md) for cost-effective, consistent delivery.', 'Berperan sebagai AI Agent Manager yang mengorkestrasi alur engineering multi-agent dan AI Gateway di 11+ provider LLM (menggunakan tools seperti 9Router, OpenCode, Claude Code, Codex, Hermes, dan Pi)—mengoptimalkan efisiensi token, pemilihan model, quota pool, fallback chain, semantic caching, serta tata kelola dokumentasi & aturan konteks Markdown (AGENTS.md / manage.md) untuk delivery yang hemat biaya dan konsisten.'),
+      text('Led end-to-end technical execution, architecture standards, and legacy modernization into 35+ domain-separated Spring Boot / Java microservices for IFSS-2 (Universitas Mercu Buana) with REST APIs, OpenAPI/Swagger, and OAuth 2.0 / JWT.', 'Memimpin eksekusi teknis end-to-end, standar arsitektur, dan modernisasi modul legacy menjadi 35+ microservice Spring Boot / Java berbasis domain untuk IFSS-2 (Universitas Mercu Buana) dengan REST API, OpenAPI/Swagger, dan OAuth 2.0 / JWT.'),
+      text('Directed delivery of IFSS-2’s three core financial pillars—RAB Budgeting & Ceiling Control, Treasury & Student Billing, and Double-Entry General Ledger with non-destructive Monthly Closing (technical breakdown in Projects).', 'Mengarahkan delivery tiga pilar keuangan inti IFSS-2—Penganggaran RAB & Pagu Anggaran, Treasury & Tagihan Mahasiswa, serta General Ledger Double-Entry dengan Tutup Buku Bulanan non-destruktif (rincian pada bagian Proyek).'),
+      text('Standardized enterprise ERP back-office portals in Next.js App Router / TypeScript (React Hook Form, Zod, Zustand, PrimeReact, Tailwind CSS) with MinIO storage, Redis caching, and JasperReports / Apache POI exports.', 'Menstandarisasi portal back-office ERP menggunakan Next.js App Router / TypeScript (React Hook Form, Zod, Zustand, PrimeReact, Tailwind CSS) terintegrasi MinIO, Redis cache, serta ekspor JasperReports / Apache POI.'),
+      text('Managed GitLab CI/CD and Argo CD GitOps for 36+ services across Mercubuana, Aori, and Kimia Farma clusters—sustaining 1,500+ backend tests, 865+ frontend tests, Playwright E2E, and 0 SonarQube issues.', 'Mengelola GitLab CI/CD dan Argo CD GitOps untuk 36+ service di cluster Mercubuana, Aori, dan Kimia Farma—menjaga 1.500+ test backend, 865+ test frontend, E2E Playwright, dan 0 isu SonarQube.'),
+      text('Operated as an AI Agent Manager orchestrating multi-agent workflows and an AI Gateway across 11+ LLM providers (9Router, OpenCode, Claude Code, Codex, Hermes, Pi)—optimizing token efficiency, quota pools, fallback chains, semantic caching, and Markdown context governance (AGENTS.md / manage.md).', 'Berperan sebagai AI Agent Manager yang mengorkestrasi alur multi-agent dan AI Gateway di 11+ provider LLM (9Router, OpenCode, Claude Code, Codex, Hermes, Pi)—mengoptimalkan efisiensi token, quota pool, fallback chain, semantic caching, serta tata kelola konteks Markdown (AGENTS.md / manage.md).'),
     ],
   },
   {
     role: 'Full-Stack Web & Mobile Developer',
     company: 'PT Sarana Integrasi Informatika Nusantara',
     period: text('September 2023 – December 2024', 'September 2023 – Desember 2024'),
-    bullets: [text('Built Notulensia & Back-Office CRM with React.js, TypeScript, Google Meet API, WhatsApp/Email reminders, and automated PDF recaps; developed cross-platform Android/iOS Mobile POS with Flutter, Dart, SQLite, Supabase, Firebase Auth, barcode scanning, and Shorebird OTA.', 'Membangun Notulensia & Back-Office CRM dengan React.js, TypeScript, Google Meet API, pengingat WhatsApp/Email, dan rekap PDF otomatis; mengembangkan Mobile POS Android/iOS dengan Flutter, Dart, SQLite, Supabase, Firebase Auth, barcode scanning, dan Shorebird OTA.')],
+    bullets: [text('Built Notulensia & Back-Office CRM with React.js, TypeScript, Google Meet API, WhatsApp/Email reminders, and automated PDF recaps; developed cross-platform Android/iOS Mobile POS with Flutter, Dart, SQLite, Supabase, Firebase Auth, barcode scanning, and Shorebird OTA.', 'Membangun Notulensia & Back-Office CRM dengan React.js, TypeScript, Google Meet API, pengingat WhatsApp/Email, dan rekap PDF otomatis; mengembangkan Mobile POS Android/iOS dengan Flutter, Dart, SQLite, Supabase, Firebase Auth, barcode scanning, dan Shorebird OTA.'),
+      text('Maintained legacy Java / WildFly services behind Kong API Gateway with Spring Security OAuth 2.0 (JWT) and containerized Docker deployments.', 'Memelihara layanan legacy Java / WildFly di belakang Kong API Gateway dengan Spring Security OAuth 2.0 (JWT) serta deployment kontainer Docker.'),
+    ],
   },
   {
     role: 'Back-End Developer', company: 'Ismaya Group',
@@ -59,14 +59,14 @@ export const projects = [
     image: '/images/job-5.webp', period: text('2025 – 2026', '2025 – 2026'),
     attribution: text('Technical Project Lead', 'Technical Project Lead'),
     description: text('RAB Budgeting & Ceiling Control; Financial Disbursement, Treasury & Student Billing; General Ledger & Double-Entry Accounting Engine.', 'RAB Budgeting & Kontrol Pagu Anggaran; Pencairan Keuangan, Treasury & Tagihan Mahasiswa; General Ledger & Mesin Akuntansi Double-Entry.'),
-    stack: ['Java 21', 'Spring Boot 3', 'Next.js App Router', 'PrimeReact', 'Zustand', 'MinIO', 'JasperReports', 'Apache POI', 'Argo CD'],
+    stack: ['Java', 'Spring Boot', 'Next.js App Router', 'PrimeReact', 'Zustand', 'MinIO', 'JasperReports', 'Apache POI', 'Argo CD'],
   },
   {
     id: 'ano-pos', shortTitle: 'Ano POS', title: 'Ano POS — Offline-First Multi-Tenant Mobile Point-of-Sale',
     image: '/images/job-4.webp', period: text('March 2024 – Present', 'Maret 2024 – Sekarang'),
     attribution: text('Independent product · Published on Google Play Store', 'Produk independen · Dipublikasikan di Google Play Store'),
     description: text('Multi-tenant local database isolation, atomic/idempotent checkout, COGS (HPP) estimation, warehouse transfers, Bluetooth thermal printing, and Shorebird OTA.', 'Isolasi database lokal multi-tenant, checkout atomik/idempoten, estimasi HPP, transfer gudang, cetak thermal Bluetooth, dan Shorebird OTA.'),
-    stack: ['Flutter', 'Dart 3.7', 'BLoC', 'bloc_concurrency', 'PowerSync', 'SQLite', 'Supabase', 'Shorebird OTA'],
+    stack: ['Flutter', 'Dart', 'BLoC', 'bloc_concurrency', 'PowerSync', 'SQLite', 'Supabase', 'Shorebird OTA'],
   },
   {
     id: 'ismaya-plus', shortTitle: 'ISMAYA+ (formerly FOOMA)', title: 'ISMAYA+ (formerly FOOMA) — F&B, Loyalty & Live Event Super-App',
@@ -92,8 +92,8 @@ export const projects = [
 ];
 
 export const skillCategories = [
-  { title: 'Back-End & Enterprise', skills: ['Java 21', 'Spring Boot 3', 'Quarkus', 'REST APIs', 'OpenAPI/Swagger', 'OAuth 2.0 / JWT', 'JasperReports', 'Apache POI', 'PHP MVC'] },
-  { title: 'Front-End & Mobile', skills: ['Next.js App Router', 'React', 'TypeScript', 'JavaScript', 'React Hook Form', 'Zod', 'Zustand', 'PrimeReact', 'Tailwind CSS', 'Flutter', 'Dart 3.7', 'BLoC', 'PowerSync', 'Shorebird OTA', 'Playwright'] },
+  { title: 'Back-End & Enterprise', skills: ['Java', 'Spring Boot', 'Quarkus', 'REST APIs', 'OpenAPI/Swagger', 'OAuth 2.0 / JWT', 'JasperReports', 'Apache POI', 'PHP MVC'] },
+  { title: 'Front-End & Mobile', skills: ['Next.js App Router', 'React', 'TypeScript', 'JavaScript', 'React Hook Form', 'Zod', 'Zustand', 'PrimeReact', 'Tailwind CSS', 'Flutter', 'Dart', 'BLoC', 'PowerSync', 'Shorebird OTA', 'Playwright'] },
   { title: 'AI Engineering & Agentic Tooling', skills: ['Apple MLX', 'MCP', 'Multi-Agent Orchestration', '9Router', 'omniroute', 'oMLX', 'db-tool', 'git-context', 'OpenCode', 'Claude Code', 'Codex', 'Hermes', 'Pi', '/bg-watch', 'Semantic Caching', 'Local LLM Inference'] },
   { title: 'Cloud, Kubernetes & DevOps', skills: ['Kubernetes', 'Docker', 'Argo CD', 'Kustomize', 'SOPS', 'GitLab CI/CD', 'SonarQube', 'kubeadm', 'Flannel', 'NGINX Ingress', 'Prometheus', 'Cloudflare Tunnel', 'Linux', 'k8s-infra', 'pg-vault', 'linux-dev-tool', 'dev-stack'] },
   { title: 'Databases, Storage & Messaging', skills: ['PostgreSQL', 'MySQL', 'SQLite', 'Supabase', 'Firebase Auth', 'Redis', 'MinIO', 'Apache Kafka'] },

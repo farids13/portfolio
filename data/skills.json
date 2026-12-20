@@ -3,12 +3,12 @@
     {
       "id": 1,
       "image": "/images/my-skills/java.webp",
-      "alt": "Java 21"
+      "alt": "Java"
     },
     {
       "id": 2,
       "image": "/images/my-skills/spring.webp",
-      "alt": "Spring Boot 3"
+      "alt": "Spring Boot"
     },
     {
       "id": 3,
