@@ -45,11 +45,12 @@ function getSection(data: CVItem[], headings: readonly string[], heading: string
 function buildSectionBlocks(data: CVItem[], headings: readonly string[], skillsHeading: string, heading: string) {
   return [
     { node: <h2>{heading}</h2>, keepWithNext: true },
-    ...getSection(data, headings, heading).map((paragraph) => {
+    ...getSection(data, headings, heading).map((paragraph, index) => {
       const isEntry = !paragraph.bullet && ENTRY_DATE_REGEX.test(paragraph.text) && heading !== skillsHeading;
       if (isEntry) {
         const separated = paragraph.text.replace(SEPARATE_DATE_REGEX, ' · ');
-        return { node: <h3 className={styles.entryTitle}>{separated}</h3>, keepWithNext: true };
+        const entryClass = index === 0 ? `${styles.entryTitle} ${styles.firstEntryTitle}` : styles.entryTitle;
+        return { node: <h3 className={entryClass}>{separated}</h3>, keepWithNext: true };
       }
       if (paragraph.bullet) {
         return { node: <p className={styles.fullBullet}>{paragraph.text}</p> };
