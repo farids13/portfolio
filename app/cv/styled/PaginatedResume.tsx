@@ -2,9 +2,10 @@
 
 import { useEffect, useRef, useState } from 'react';
 
+import styles from './resume.module.css';
+
 import type { ReactNode } from 'react';
 
-import styles from './resume.module.css';
 
 type Block = { node: ReactNode; keepWithNext?: boolean };
 type Page = { left: number[]; right: number[] };
@@ -56,7 +57,9 @@ export default function PaginatedResume({ header, contacts, left, right }: {
     return () => { cancelled = true; };
   }, [left, right]);
 
-  const renderBlocks = (blocks: Block[], indexes: number[]) => indexes.map(index => <div className={styles.flowBlock} key={index}>{blocks[index].node}</div>);
+  const renderBlocks = (blocks: Block[], indexes: number[]) => indexes.map(index => (
+    blocks[index] ? <div className={styles.flowBlock} key={index}>{blocks[index].node}</div> : null
+  ));
 
   return <>
     <div className={styles.measurement} ref={measureRef} aria-hidden="true">

@@ -4,11 +4,13 @@ const text = (en: string, id: string): LocalizedText => ({ en, id });
 export const profile = {
   name: 'Farid Satria',
   title: 'Senior Full-Stack, Back-End & AI-Native Software Engineer',
-  location: 'South Jakarta, Indonesia',
+  location: 'Surabaya, Indonesia',
   email: 'faridsatria24@gmail.com',
   phone: '+62 895-3584-96255',
   url: 'https://www.difast.my.id/',
   cvUrl: '/assets/cv/CV_Farid_Satria_2026.docx',
+  cvPdfUrl: '/assets/cv/CV_Farid_Satria_2026.pdf',
+  cvPdfUrlId: '/assets/cv/CV_Farid_Satria_2026_ID.pdf',
   years: 6,
   summary: 'Results-driven Software Engineer with 6+ years of experience building and modernizing enterprise-grade Financial ERP, Budgeting (RAB), General Ledger Accounting, and Student Billing platforms (IFSS-2), alongside event-driven Java microservices (ISMAYA+), offline-first mobile POS solutions (Ano POS), and AI-assisted engineering workflows. Proven track record in leading technical execution and code architecture across backend microservices and back-office portals, managing 35+ microservice configurations across multi-cluster GitOps pipelines, and enforcing strict CI/CD quality gates (1,500+ unit tests, zero SonarQube issues).',
 };
@@ -25,6 +27,7 @@ export const experience = [
       text('Delivered double-entry journals, General Ledger, Subledger, Trial Balance, Balance Sheet, Profit & Loss, Tax Reports, Cash/Bank Reconciliation, Student Billing, and non-destructive Monthly Closing.', 'Mengembangkan jurnal double-entry, General Ledger, Subledger, Trial Balance, Balance Sheet, Profit & Loss, laporan pajak, rekonsiliasi kas/bank, tagihan mahasiswa, dan Monthly Closing non-destruktif.'),
       text('Built Next.js App Router / TypeScript portals with React Hook Form, Zod, Zustand, PrimeReact, and Tailwind CSS; integrated MinIO, Redis, JasperReports, and Apache POI.', 'Membangun portal Next.js App Router / TypeScript dengan React Hook Form, Zod, Zustand, PrimeReact, dan Tailwind CSS; mengintegrasikan MinIO, Redis, JasperReports, serta Apache POI.'),
       text('Managed GitLab CI/CD and Argo CD GitOps for 36+ services across Mercubuana, Aori, and Kimia Farma clusters; enforced SonarQube quality gates with 1,500+ backend tests, 865+ frontend tests, zero SonarQube issues, and Playwright E2E tests.', 'Mengelola GitLab CI/CD dan Argo CD GitOps untuk 36+ service di cluster Mercubuana, Aori, serta Kimia Farma; menerapkan quality gate SonarQube dengan 1.500+ test backend, 865+ test frontend, nol isu SonarQube, serta test E2E Playwright.'),
+      text('Operated as an AI Agent Manager orchestrating multi-agent engineering workflows and an AI Gateway across 11+ LLM providers (using tools such as 9Router, OpenCode, Claude Code, Codex, Hermes, and Pi)—optimizing token efficiency, model selection, quota pools, fallback chains, semantic caching, and structured Markdown documentation & context governance (AGENTS.md / manage.md) for cost-effective, consistent delivery.', 'Berperan sebagai AI Agent Manager yang mengorkestrasi alur engineering multi-agent dan AI Gateway di 11+ provider LLM (menggunakan tools seperti 9Router, OpenCode, Claude Code, Codex, Hermes, dan Pi)—mengoptimalkan efisiensi token, pemilihan model, quota pool, fallback chain, semantic caching, serta tata kelola dokumentasi & aturan konteks Markdown (AGENTS.md / manage.md) untuk delivery yang hemat biaya dan konsisten.'),
     ],
   },
   {

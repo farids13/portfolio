@@ -2,7 +2,8 @@
 
 - Preview route: `/cv/styled`.
 - Print using **Print / Save as PDF**. Choose A4, 100% scale, no browser headers/footers.
-- The portfolio download button offers two choices: direct DOCX download and a new-tab styled CV preview for Print / Save as PDF. There is no finalized modern PDF download yet; the old generated PDF is unchanged.
+- The portfolio download button offers two choices: direct ATS DOCX download and a new-tab styled CV preview (`/cv/styled`), whose toolbar provides both **Download PDF** and **Print / Save as PDF**.
+- Final styled PDF: `public/assets/cv/CV_Farid_Satria_2026.pdf` (4 A4 pages, exported from the local production `/cv/styled` route with Chromium/Edge headless, browser headers/footers disabled). Regenerate this asset after CV content or layout changes; do not use `generate:cv`, which produces the older summarized text-only PDF.
 - `/cv/styled` is linked from the download choices and remains noindex, not an authenticated/private route. No editing controls are exposed; print controls appear only on the CV preview.
 - Full CV content: `data/cv-full.json`, extracted verbatim from the supplied DOCX using `python3 scripts/extract-cv-content.py`. Do not substitute summarized portfolio content for the full CV. Contact URL uses the portfolio's current domain.
 - Layout: `app/cv/styled/page.tsx`.

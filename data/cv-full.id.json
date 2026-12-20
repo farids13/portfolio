@@ -1,0 +1,270 @@
+[
+  {
+    "text": "FARID SATRIA",
+    "bullet": false
+  },
+  {
+    "text": "Senior Full-Stack, Back-End & AI-Native Software Engineer",
+    "bullet": false
+  },
+  {
+    "text": "Surabaya, Indonesia  |  +62 895-3584-96255  |  faridsatria24@gmail.com  |  https://www.difast.my.id/",
+    "bullet": false
+  },
+  {
+    "text": "RINGKASAN PROFESIONAL",
+    "bullet": false
+  },
+  {
+    "text": "Software Engineer berorientasi hasil dengan 6+ tahun pengalaman profesional di Jakarta dan Surabaya dalam membangun serta memodernisasi platform Financial ERP, Budgeting (RAB), General Ledger Accounting, dan Student Billing berskala enterprise (IFSS-2), di samping microservice Java berbasis event, aplikasi POS mobile offline-first, serta alur kerja engineering berbasis AI. Menguasai Java (Java 8/21, Spring Boot 3, Quarkus), Next.js / React (TypeScript), Flutter (Dart), PostgreSQL, Redis, Kubernetes / Argo CD, serta AI Engineering (AI Gateway & Efisiensi Token, Inferensi Lokal MLX, MCP, Orkestrasi Multi-Agent, Tata Kelola Konteks Markdown). Berpengalaman memimpin eksekusi teknis dan arsitektur kode di microservice backend maupun portal back-office, mengelola 35+ konfigurasi microservice di pipeline GitOps multi-cluster, serta menjaga quality gate CI/CD secara ketat (1.500+ unit test, nol isu SonarQube).",
+    "bullet": false
+  },
+  {
+    "text": "PENGALAMAN KERJA",
+    "bullet": false
+  },
+  {
+    "text": "Full-Stack & Back-End Software Engineer (Technical Lead – IFSS-2) — PT Buana Varia Komputama (PT Harmonix Teknologi Peentar)Januari 2025 – Desember 2026",
+    "bullet": false
+  },
+  {
+    "text": "Dipercaya oleh manajemen engineering untuk memimpin eksekusi teknis end-to-end, standar kode dan arsitektur, serta delivery fitur inti IFSS-2 (Integrated Financial & Student System — Universitas Mercu Buana) pada 35+ microservice berskala enterprise.",
+    "bullet": false
+  },
+  {
+    "text": "Modernisasi Microservice Enterprise & Arsitektur Keuangan Inti (Java 21, Spring Boot 3, PostgreSQL, Redis, MinIO):",
+    "bullet": true
+  },
+  {
+    "text": "Modernisasi Microservice Enterprise: Memimpin dan mengeksekusi migrasi modul legacy menjadi microservice Spring Boot 3 (Java 21) yang terpisah per domain (accounting, authentication, student, organization, partner, HR, governance, address, dan notification) dengan REST API terstandarisasi, dokumentasi Swagger/OpenAPI, serta keamanan OAuth 2.0 / JWT.",
+    "bullet": true
+  },
+  {
+    "text": "Perencanaan & Kontrol Anggaran (Sistem RAB): Merancang alur Perencanaan Anggaran (RAB) end-to-end, manajemen pagu anggaran dengan pessimistic locking, alur transfer/relokasi anggaran (termasuk transfer non-RAB dan berulang), serta pemantauan Budget vs. Realization secara real-time lengkap dengan pemulihan upload massal Excel.",
+    "bullet": true
+  },
+  {
+    "text": "Pencairan Keuangan & Mesin Persetujuan Multi-Level: Membangun alur transaksi keuangan inti—Payment Request, Cash Advance (CAR & validasi limit), Laporan Pertanggungjawaban (LPJ), Petty Cash, Transfer Antar Rekening, Payment Voucher, dan Cheque Clearance—yang mendukung persetujuan multi-level, proteksi konkurensi auto-save, dan penomoran voucher atomik.",
+    "bullet": true
+  },
+  {
+    "text": "Akuntansi Inti, General Ledger (GL) & Tutup Buku Periode: Mengembangkan Entri Jurnal Double-Entry manual & otomatis, impor jurnal batch JSON/Excel, Buku Besar (General Ledger), Buku Besar Pembantu (Subsidiary Ledger), Neraca Saldo (Trial Balance), Neraca (Balance Sheet), Laba Rugi (Profit & Loss), Laporan Pajak, Rekonsiliasi Kas/Bank, serta Tutup Buku Bulanan non-destruktif.",
+    "bullet": true
+  },
+  {
+    "text": "Siklus Tagihan Mahasiswa & Non-Mahasiswa: Mengembangkan alur verifikasi, monitoring, dan pelaporan untuk Tagihan Mahasiswa, Kwitansi Pembayaran Mahasiswa, Tagihan Eksternal, serta Penerimaan Non-Mahasiswa dengan kontrol akses RBAC berbasis lokasi, caching terdistribusi Redis, dan ekspor PDF & Excel menggunakan JasperReports / Apache POI.",
+    "bullet": true
+  },
+  {
+    "text": "Front-End Web Enterprise Back-Office (Next.js App Router, React, TypeScript, PrimeReact, Tailwind CSS, Zustand):",
+    "bullet": true
+  },
+  {
+    "text": "Membangun dan menstandarisasi modul UI back-office ERP yang kompleks menggunakan Next.js (App Router), TypeScript, React Hook Form, Zod, Zustand, PrimeReact, dan Tailwind CSS, lengkap dengan filter tersimpan di URL, dropdown remote lazy-loaded, format tampilan Rupiah/akuntansi standar, serta skeleton loading.",
+    "bullet": true
+  },
+  {
+    "text": "Mengintegrasikan penyimpanan objek MinIO (presigned URL, upload multipart dengan pelacakan progres, deteksi file rusak, serta penggantian file teraudit), pemulihan otomatis saat sesi berakhir, dan auto-save form yang aman di portal budgeting, treasury, dan accounting.",
+    "bullet": true
+  },
+  {
+    "text": "Kubernetes, GitOps & Quality Gate Otomatis (Argo CD, Kustomize, SOPS, SonarQube, Playwright):",
+    "bullet": true
+  },
+  {
+    "text": "Mengelola overlay konfigurasi multi-environment (peentar-config) dan secret terenkripsi .sops.yaml untuk 36+ microservice pada cluster produksi Mercubuana (16 service), Aori (20 service), dan Kimia Farma (nginx-ingress, cert-manager).",
+    "bullet": true
+  },
+  {
+    "text": "Mengoperasikan alur GitOps end-to-end dari GitLab CI/CD ke Container Registry hingga Argo CD ApplicationSet, serta mendiagnosis isu Pod OOM/eviction, degradasi cache Redis, dan routing internal *.svc.cluster.local vs. ingress publik untuk Next.js SSR.",
+    "bullet": true
+  },
+  {
+    "text": "Menerapkan SonarQube Quality Gates, Checkstyle/PMD, integration test JUnit, dan E2E test Playwright melalui pipeline preflight berbasis git-worktree terisolasi—menjaga 1.500+ unit test back-end, 865+ unit test front-end, dan nol isu SonarQube Quality Gate.",
+    "bullet": true
+  },
+  {
+    "text": "Memelihara layanan legacy Java 8 / WildFly di belakang Kong API Gateway dengan Spring Security OAuth 2.0 (JWT) serta deployment kontainer Docker.",
+    "bullet": true
+  },
+  {
+    "text": "AI Agent Manager & Optimasi AI Gateway (Orkestrasi Multi-Agent, Efisiensi Token & Tata Kelola Konteks):",
+    "bullet": true
+  },
+  {
+    "text": "Mengelola dan mengorkestrasi agen AI engineering secara paralel untuk delivery fitur dan verifikasi preflight menggunakan arsitektur AI Gateway di 11+ provider LLM (dengan tools seperti 9Router, OpenCode, Claude Code, Codex, Hermes, dan Pi)—mengoptimalkan efisiensi penggunaan token, pemilihan model, quota pool, fallback chain, semantic caching, serta tata kelola dokumentasi & aturan konteks Markdown (AGENTS.md / manage.md) agar eksekusi konsisten dan hemat biaya.",
+    "bullet": true
+  },
+  {
+    "text": "Full-Stack Web & Mobile Developer — PT Sarana Integrasi Informatika NusantaraSeptember 2023 – Desember 2024",
+    "bullet": false
+  },
+  {
+    "text": "Memimpin pengembangan web full-stack dan aplikasi mobile lintas platform untuk manajemen rapat, CRM, dan produk Point-of-Sale ritel.",
+    "bullet": false
+  },
+  {
+    "text": "Platform Notulensia & Back-Office CRM (React.js, TypeScript, REST APIs): Membangun antarmuka web responsif dan modul CRM back-office untuk registrasi pengguna, manajemen master data, dan akses administrator berbasis peran; mengintegrasikan Google Meet API, pengingat otomatis WhatsApp/Email, serta generator rekap rapat PDF otomatis.",
+    "bullet": true
+  },
+  {
+    "text": "Aplikasi Mobile Point-of-Sale (Flutter, Dart, SQLite, Supabase, Firebase, Shorebird): Mengembangkan aplikasi POS lintas platform Android & iOS dengan fitur Google Authentication (Firebase), pemindaian barcode berbasis kamera, pelacakan laba kotor/bersih real-time, penyimpanan offline SQLite dengan sinkronisasi cloud Supabase, dan update OTA Shorebird.",
+    "bullet": true
+  },
+  {
+    "text": "Back-End Developer — Ismaya GroupOktober 2022 – Agustus 2023",
+    "bullet": false
+  },
+  {
+    "text": "Mengembangkan microservice back-end inti untuk ISMAYA+ (sebelumnya FOOMA), Super-App F&B & Lifestyle milik Ismaya Group (500K+ unduhan, rating 4.4★ di Google Play Store).",
+    "bullet": false
+  },
+  {
+    "text": "Mesin Pembayaran Token Event & Refund (Java, Quarkus, PostgreSQL): Membangun sistem pembayaran token digital dan refund mandiri yang aman untuk tenant makanan di acara live event, mempercepat proses checkout dan rekonsiliasi transaksi.",
+    "bullet": true
+  },
+  {
+    "text": "Microservice Loyalty, Voucher & Misi (Apache Kafka, REST APIs): Merancang layanan segmentasi pelanggan, validasi voucher, pemicu reward berbasis misi, dan survei pengguna yang terintegrasi langsung ke alur checkout.",
+    "bullet": true
+  },
+  {
+    "text": "API Manajemen Back-Office: Mengembangkan API terpusat untuk aturan loyalty, akses pengguna, dan pelacakan transaksi dengan dokumentasi Swagger/OpenAPI yang terstandarisasi.",
+    "bullet": true
+  },
+  {
+    "text": "Back-End Developer (Intern) — MyRepublic IndonesiaAgustus 2022 – Oktober 2022",
+    "bullet": false
+  },
+  {
+    "text": "Microservice Autentikasi & OTP (Java, Apache Kafka): Mengembangkan API pembuatan dan verifikasi One-Time Password (OTP) yang aman untuk login aplikasi mobile (Stella Project MVP 2) dengan pengiriman asinkron melalui broker Apache Kafka.",
+    "bullet": true
+  },
+  {
+    "text": "Full-Stack Web Developer — FreelanceJanuari 2020 – Juli 2022",
+    "bullet": false
+  },
+  {
+    "text": "Aplikasi Web Supply Chain & Pemantauan Penjualan (PHP MVC, MySQL, JavaScript, Bootstrap): Menjalankan analisis kebutuhan end-to-end, perancangan database relasional, dan implementasi full-stack dengan pelacakan produk berbasis barcode untuk mendigitalkan transaksi inventori harian.",
+    "bullet": true
+  },
+  {
+    "text": "PENGALAMAN PROYEK & R&D AI ENGINEERING",
+    "bullet": false
+  },
+  {
+    "text": "IFSS-2 (Integrated Financial & Student System) — Universitas Mercu Buana (Technical Project Lead)Januari 2025 – Desember 2026",
+    "bullet": false
+  },
+  {
+    "text": "Dipercaya manajemen untuk memimpin arsitektur modul, konvensi penulisan kode, dan delivery end-to-end pada tiga pilar enterprise inti: Penganggaran RAB, Keuangan/Treasury, dan General Ledger.",
+    "bullet": false
+  },
+  {
+    "text": "Core 1 — Penganggaran RAB & Kontrol Pagu Anggaran (Java 21, Spring Boot 3, Next.js, PostgreSQL): Merancang Perencanaan Anggaran (RAB), penegakan pagu anggaran dengan pessimistic locking, alur transfer/relokasi anggaran (RAB/Non-RAB), pengecualian anggaran COA, serta pelacakan Budget vs. Realization real-time dengan pemulihan upload massal Excel.",
+    "bullet": true
+  },
+  {
+    "text": "Core 2 — Pencairan Keuangan, Treasury & Tagihan (Spring Boot 3, Redis, JasperReports, Apache POI, MinIO): Mengembangkan Payment Request, Cash Advance (CAR), Laporan Pertanggungjawaban (LPJ), Petty Cash, Transfer Antar Rekening, Payment Voucher (penomoran atomik & lock konkurensi), Cheque Clearance, verifikasi tagihan mahasiswa/non-mahasiswa, serta laporan keuangan PDF/Excel otomatis.",
+    "bullet": true
+  },
+  {
+    "text": "Core 3 — General Ledger & Mesin Akuntansi Double-Entry (PostgreSQL, TypeScript, PrimeReact): Mengembangkan Entri Jurnal Double-Entry manual & otomatis, impor jurnal batch JSON/Excel, Buku Besar (GL), Buku Besar Pembantu, Neraca Saldo, Neraca, Laba Rugi, Laporan Pajak, Rekonsiliasi Kas/Bank, dan Tutup Buku Bulanan non-destruktif.",
+    "bullet": true
+  },
+  {
+    "text": "Ano POS — Point-of-Sale Mobile Multi-Tenant Offline-First (Tersedia di Google Play Store)Maret 2024 – Sekarang",
+    "bullet": false
+  },
+  {
+    "text": "Merancang dan memelihara aplikasi POS mobile offline-first untuk UMKM menggunakan Flutter (Dart 3.7), BLoC (bloc_concurrency), PowerSync (SQLite), dan Supabase.",
+    "bullet": true
+  },
+  {
+    "text": "Menerapkan atomisitas/idempotensi checkout, isolasi data multi-tenant secara ketat di level database lokal, penyimpanan data tulis offline saat logout, serta rekonsiliasi konflik untuk sinkronisasi server yang ditolak.",
+    "bullet": true
+  },
+  {
+    "text": "Mengimplementasikan alur transfer stok gudang ke toko, dashboard estimasi HPP (COGS), pemindaian barcode kamera, pencetakan struk thermal Bluetooth, serta Shorebird OTA dengan pipeline rilis otomatis GitHub Actions.",
+    "bullet": true
+  },
+  {
+    "text": "ISMAYA+ (sebelumnya FOOMA) — Super-App F&B, Loyalty & Live Event (500K+ Unduhan di Google Play)Oktober 2022 – Agustus 2023",
+    "bullet": false
+  },
+  {
+    "text": "Merancang dan memelihara microservice back-end inti (Java Quarkus, Apache Kafka, PostgreSQL) yang mendukung segmentasi pelanggan, reward loyalty koin/voucher, gamifikasi misi, serta pembayaran dan refund token digital pada live event.",
+    "bullet": true
+  },
+  {
+    "text": "AI Engineering, AI Gateway, Inferensi LLM Lokal & Platform Multi-Agent (9Router, omniroute, oMLX)2026",
+    "bullet": false
+  },
+  {
+    "text": "Routing LLM Multi-Provider & Inferensi Lokal MLX: Merancang layer routing AI terpadu (9Router & omniroute) dengan protokol OpenAI/Anthropic di 11+ provider dilengkapi fallback chain SQLite, semantic caching, dan quota pool, dipadukan dengan inferensi lokal Apple Silicon MLX (oMLX) untuk menjalankan Qwen3-Coder-30B, DeepSeek-R1, Gemma-4, dan Whisper dengan KV caching berjenjang RAM/SSD.",
+    "bullet": true
+  },
+  {
+    "text": "Orkestrasi Multi-Agent, MCP & Ekstensi Kustom: Merancang alur kerja subagent paralel pada OpenCode, Claude Code, Codex CLI, Pi Agent, dan Hermes Agent (dengan gateway Telegram serta monitor cron CI/CD glab terjadwal); mengintegrasikan MCP server (stitch, dart, graphify), knowledge graph kode/wiki lokal (MEX), serta pemantau pipeline background TypeScript kustom (/bg-watch).",
+    "bullet": true
+  },
+  {
+    "text": "Guardrail Keamanan AI & Konteks (db-tool & git-context): Membangun db-tool, CLI dan dashboard web PostgreSQL read-only yang teraudit untuk memblokir query mutasi/DoS demi inspeksi database AI yang aman, serta git-context untuk menyinkronkan aturan repositori (AGENTS.md) dan alur GitLab antara lingkungan macOS lokal dan Coder remote.",
+    "bullet": true
+  },
+  {
+    "text": "Infrastruktur & Tooling Produktivitas Developer (k8s-infra, pg-vault, linux-dev-tool, dev-stack)2026",
+    "bullet": false
+  },
+  {
+    "text": "k8s-infra & Operasi Cloud-Native: Membangun stack Kubernetes home-lab yang dapat direproduksi menggunakan kubeadm, Flannel, NGINX Ingress, Argo CD (App-of-Apps), kube-prometheus-stack, dan Cloudflare Tunnel.",
+    "bullet": true
+  },
+  {
+    "text": "pg-vault, dev-stack & linux-dev-tool: Membuat TUI backup/restore PostgreSQL berbasis Python/Bash dengan verifikasi arsip SHA-256 (pg-vault), orkestrator workspace fallback lokal (dev-stack), dan CLI provisioning Linux modular (linux-dev-tool).",
+    "bullet": true
+  },
+  {
+    "text": "KEAHLIAN TEKNIS",
+    "bullet": false
+  },
+  {
+    "text": "Back-End & Enterprise: Java (8 / 21), Spring Boot 3, Quarkus, Spring Security (OAuth 2.0 / JWT), Spring Data JPA (Hibernate), WildFly, OpenFeign, JasperReports, Apache PDFBox, Apache POI, PHP",
+    "bullet": false
+  },
+  {
+    "text": "Front-End & Mobile: Next.js (App Router), React, TypeScript, Flutter / Dart 3.7, BLoC, Zustand, PrimeReact, Tailwind CSS, React Hook Form, Zod",
+    "bullet": false
+  },
+  {
+    "text": "AI Engineering & Agentic Tooling: AI Gateway & Routing API LLM (Protokol OpenAI/Anthropic), Optimasi Token & Kuota, Inferensi Lokal MLX (oMLX), Orkestrasi Multi-Agent (OpenCode, Claude Code, Codex, Hermes, Pi), MCP (Model Context Protocol), Whisper STT, Tata Kelola Konteks & Dokumentasi (AGENTS.md, manage.md), Knowledge Graph (graphify, MEX)",
+    "bullet": false
+  },
+  {
+    "text": "Cloud, Kubernetes & DevOps: Kubernetes, Argo CD (GitOps), Kustomize, Helm, SOPS, Docker, GitLab CI/CD, GitHub Actions, Kong API Gateway, Prometheus, OpenTelemetry, SonarQube, Checkstyle, PMD, JUnit, Playwright, Cloudflare Tunnel",
+    "bullet": false
+  },
+  {
+    "text": "Database, Storage & Messaging: PostgreSQL, MySQL, Redis, PowerSync (SQLite), Supabase, Firebase, Apache Kafka, MinIO Object Storage",
+    "bullet": false
+  },
+  {
+    "text": "PENDIDIKAN, ORGANISASI & SERTIFIKASI",
+    "bullet": false
+  },
+  {
+    "text": "Sarjana Pendidikan Teknik Elektro — Universitas Negeri Surabaya (UNESA)Juli 2017 – Juni 2021  |  IPK: 3.62 / 4.00",
+    "bullet": false
+  },
+  {
+    "text": "Skripsi: Pengembangan Trainer Self-Balancing Robot Berbasis ESP32 sebagai Media Pembelajaran Sistem Kendali Robotika.",
+    "bullet": true
+  },
+  {
+    "text": "Organisasi: Anggota Dewo Robotics — Universitas Negeri Surabaya (2018 – 2021).",
+    "bullet": true
+  },
+  {
+    "text": "Sertifikasi & Prestasi: Sertifikasi Back-End Developer Kawah Edukasi Batch II  |  Juara Harapan – Kontes Robot Pemadam Api Indonesia (KRPAI) Nasional, 2019.",
+    "bullet": true
+  }
+]

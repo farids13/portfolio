@@ -14,7 +14,7 @@ export default function ProfileStructuredData() {
       url: profile.url,
       email: profile.email,
       telephone: profile.phone,
-      address: { '@type': 'PostalAddress', addressLocality: 'South Jakarta', addressCountry: 'ID' },
+      address: { '@type': 'PostalAddress', addressLocality: 'Surabaya', addressCountry: 'ID' },
       alumniOf: { '@type': 'CollegeOrUniversity', name: 'State University of Surabaya (UNESA)' },
       knowsAbout: skillCategories.flatMap(category => category.skills),
       sameAs: ['https://github.com/farids13', 'https://www.linkedin.com/in/farid-satria-508975a6'],

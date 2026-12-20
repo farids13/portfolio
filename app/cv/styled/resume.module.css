@@ -19,8 +19,12 @@
 .measurement .entryTitle { margin-top: 5mm; margin-bottom: 2mm; font-size: 12px; }
 
 .toolbar { max-width: 210mm; margin: 0 auto 12px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; font-size: 13px; }
-.toolbar button { padding: 10px 18px; background: #171717; color: white; border-radius: 5px; cursor: pointer; }
-.toolbar a { color: #171717; text-decoration: underline; }
+.toolbarActions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.toolbar button, .downloadButton { padding: 10px 18px; background: #171717; color: white; border-radius: 5px; cursor: pointer; text-decoration: none; }
+.toolbar a:not(.downloadButton) { color: #171717; text-decoration: underline; }
+.langSwitch { display: inline-flex; border: 1px solid #171717; border-radius: 5px; overflow: hidden; background: #fff; }
+.toolbar .langButton { padding: 9px 12px; background: transparent; color: #171717; border-radius: 0; font-weight: 600; font-size: 12px; border: 0; }
+.toolbar .langButtonActive { background: #171717; color: #fff; }
 .printHint { max-width: 210mm; margin: 0 auto 20px; color: #555; font-size: 12px; }
 .sheet { box-sizing: border-box; display: flex; flex-direction: column; position: relative; width: 210mm; height: 297mm; margin: 0 auto 24px; padding: 12mm; background: #fff; box-shadow: 0 4px 24px #00000016; }
 .header { display: flex; gap: 10mm; align-items: center; margin-bottom: 7mm; }

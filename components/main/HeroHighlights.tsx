@@ -50,6 +50,7 @@ export default function HeroHighlights() {
         <p className={styles.eyebrow}>{isId ? 'Pengalaman nyata' : 'Engineering impact'}</p>
         <dl className={styles.metrics}>
           <div><dt>{profile.years}+</dt><dd>{isId ? 'Tahun pengalaman' : 'Years of experience'}</dd></div>
+          <div><dt>11+</dt><dd>{isId ? 'Provider LLM · AI Gateway' : 'LLM providers · AI Gateway'}</dd></div>
           <div><dt>35+</dt><dd>Microservices</dd></div>
           <div><dt>1,500+</dt><dd>Backend tests</dd></div>
         </dl>
