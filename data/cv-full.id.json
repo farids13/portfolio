@@ -16,7 +16,7 @@
     "bullet": false
   },
   {
-    "text": "Senior Full-Stack & Back-End Software Engineer dengan 6+ tahun pengalaman profesional di Jakarta dan Surabaya dalam membangun serta memodernisasi platform Financial ERP, Budgeting (RAB), General Ledger Accounting, dan Student Billing berskala enterprise (IFSS-2), di samping microservice Java berbasis event, aplikasi POS mobile offline-first, serta alur kerja engineering berbasis AI. Menguasai Java (Spring Boot, Quarkus), Next.js / React (TypeScript), Flutter (Dart), PostgreSQL, Redis, Kubernetes / Argo CD, serta AI Engineering (AI Gateway & Efisiensi Token, Inferensi Lokal MLX, MCP, Orkestrasi Multi-Agent, Tata Kelola Konteks Markdown). Berpengalaman memimpin eksekusi teknis dan arsitektur kode di microservice backend maupun portal back-office, mengelola 35+ konfigurasi microservice di pipeline GitOps multi-cluster, serta menjaga quality gate CI/CD secara ketat (1.500+ unit test, nol isu SonarQube).",
+    "text": "Senior Full-Stack & Back-End Software Engineer dengan 6+ tahun pengalaman profesional di Jakarta dan Surabaya dalam mengembangkan serta memodernisasi sistem financial ERP, penganggaran (RAB), akuntansi general ledger, dan tagihan mahasiswa berskala enterprise. Berpengalaman membangun microservice Java berbasis event, aplikasi POS mobile offline-first, serta alur kerja engineering berbasis AI. Menguasai Java (Spring Boot, Quarkus), Next.js / React (TypeScript), Flutter (Dart), PostgreSQL, Redis, Kubernetes / Argo CD, serta AI Engineering (AI Gateway & Efisiensi Token, Inferensi Lokal MLX, MCP, Orkestrasi Multi-Agent, Tata Kelola Konteks Markdown). Berpengalaman memimpin eksekusi teknis dan arsitektur kode di microservice backend maupun portal back-office, mengelola 35+ konfigurasi microservice di pipeline GitOps multi-cluster, serta menjaga quality gate CI/CD secara ketat (1.500+ unit test, nol isu SonarQube).",
     "bullet": false
   },
   {
@@ -24,11 +24,11 @@
     "bullet": false
   },
   {
-    "text": "Full-Stack & Back-End Software Engineer (Technical Lead – IFSS-2) — PT Buana Varia Komputama (PT Harmonix Teknologi Peentar)Januari 2025 – Desember 2026",
+    "text": "Full-Stack & Back-End Software Engineer (Technical Lead) — PT Buana Varia Komputama (PT Harmonix Teknologi Peentar)Januari 2025 – Desember 2026",
     "bullet": false
   },
   {
-    "text": "Dipercaya oleh manajemen engineering untuk memimpin eksekusi teknis end-to-end, standar kode dan arsitektur, serta delivery fitur inti IFSS-2 (Integrated Financial & Student System — Universitas Mercu Buana) pada 35+ microservice berskala enterprise.",
+    "text": "Dipercaya oleh manajemen engineering untuk memimpin eksekusi teknis end-to-end, standar kode dan arsitektur, serta delivery fitur inti Institutional Financial Support System (Universitas Mercu Buana) pada 35+ microservice berskala enterprise.",
     "bullet": false
   },
   {
@@ -36,7 +36,7 @@
     "bullet": true
   },
   {
-    "text": "Delivery Sistem Keuangan & Akuntansi Inti: Mengarahkan delivery end-to-end tiga pilar enterprise IFSS-2—Penganggaran RAB & Kontrol Pagu Anggaran, Treasury & Tagihan Mahasiswa, serta General Ledger Double-Entry dengan Tutup Buku Bulanan non-destruktif (rincian teknis pada Pengalaman Proyek).",
+    "text": "Delivery Sistem Keuangan & Akuntansi Inti: Mengarahkan delivery end-to-end tiga pilar enterprise Institutional Financial Support System—Penganggaran RAB & Kontrol Pagu Anggaran, Treasury & Tagihan Mahasiswa, serta General Ledger Double-Entry dengan Tutup Buku Bulanan non-destruktif (rincian teknis pada Pengalaman Proyek).",
     "bullet": true
   },
   {
@@ -112,7 +112,7 @@
     "bullet": false
   },
   {
-    "text": "IFSS-2 (Integrated Financial & Student System) — Universitas Mercu Buana (Technical Project Lead)Januari 2025 – Desember 2026",
+    "text": "Institutional Financial Support System — Universitas Mercu Buana (Technical Project Lead)Januari 2025 – Desember 2026",
     "bullet": false
   },
   {

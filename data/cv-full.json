@@ -16,7 +16,7 @@
     "bullet": false
   },
   {
-    "text": "Senior Full-Stack & Back-End Software Engineer with 6+ years of experience building and modernizing enterprise-grade Financial ERP, Budgeting (RAB), General Ledger Accounting, and Student Billing platforms (IFSS-2), alongside event-driven Java microservices, offline-first mobile POS solutions, and AI-assisted engineering workflows. Proficient in Java (Spring Boot, Quarkus), Next.js / React (TypeScript), Flutter (Dart), PostgreSQL, Redis, Kubernetes / Argo CD, and AI Engineering (AI Gateway & Token Optimization, Local MLX Inference, MCP, Multi-Agent Orchestration, Markdown Context Governance). Proven track record in leading technical execution and code architecture across backend microservices and back-office portals, managing 35+ microservice configurations across multi-cluster GitOps pipelines, and enforcing strict CI/CD quality gates (1,500+ unit tests, zero SonarQube issues).",
+    "text": "Senior Full-Stack & Back-End Software Engineer with 6+ years of experience developing and modernizing enterprise-grade financial ERP, budgeting (RAB), general ledger accounting, and student billing systems. Experienced in building event-driven Java microservices, offline-first mobile POS applications, and AI-assisted engineering workflows. Proficient in Java (Spring Boot, Quarkus), Next.js / React (TypeScript), Flutter (Dart), PostgreSQL, Redis, Kubernetes / Argo CD, and AI Engineering (AI Gateway & Token Optimization, Local MLX Inference, MCP, Multi-Agent Orchestration, Markdown Context Governance). Proven track record of leading technical execution and code architecture across backend microservices and back-office portals, managing 35+ microservice configurations across multi-cluster GitOps pipelines, and enforcing strict CI/CD quality gates (1,500+ unit tests, zero SonarQube issues).",
     "bullet": false
   },
   {
@@ -24,11 +24,11 @@
     "bullet": false
   },
   {
-    "text": "Full-Stack & Back-End Software Engineer (Technical Lead – IFSS-2) — PT Buana Varia Komputama (PT Harmonix Teknologi Peentar)January 2025 – December 2026",
+    "text": "Full-Stack & Back-End Software Engineer (Technical Lead) — PT Buana Varia Komputama (PT Harmonix Teknologi Peentar)January 2025 – December 2026",
     "bullet": false
   },
   {
-    "text": "Delegated by engineering management to lead end-to-end technical execution, code style/architecture standards, and core feature delivery for IFSS-2 (Integrated Financial & Student System — Universitas Mercu Buana) across 35+ enterprise microservices.",
+    "text": "Delegated by engineering management to lead end-to-end technical execution, code style/architecture standards, and core feature delivery for the Institutional Financial Support System (Universitas Mercu Buana) across 35+ enterprise microservices.",
     "bullet": false
   },
   {
@@ -36,7 +36,7 @@
     "bullet": true
   },
   {
-    "text": "Core Financial & Accounting Delivery: Directed end-to-end delivery of IFSS-2's three core enterprise pillars—RAB Budgeting & Ceiling Control, Treasury & Student Billing, and Double-Entry General Ledger with non-destructive Monthly Closing (detailed in Project Experience).",
+    "text": "Core Financial & Accounting Delivery: Directed end-to-end delivery of the Institutional Financial Support System's three core enterprise pillars—RAB Budgeting & Ceiling Control, Treasury & Student Billing, and Double-Entry General Ledger with non-destructive Monthly Closing (detailed in Project Experience).",
     "bullet": true
   },
   {
@@ -112,7 +112,7 @@
     "bullet": false
   },
   {
-    "text": "IFSS-2 (Integrated Financial & Student System) — Universitas Mercu Buana (Technical Project Lead)January 2025 – December 2026",
+    "text": "Institutional Financial Support System — Universitas Mercu Buana (Technical Project Lead)January 2025 – December 2026",
     "bullet": false
   },
   {
